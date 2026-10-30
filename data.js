@@ -116,6 +116,56 @@ window.PR_DATA = {
           url: "https://www.reuters.com/",
           why: "模型公司与中国产业资本、美国社交巨头在同一周「补血」：AI 军备竞赛的弹药来自一级市场，下一轮内容工具的价格战只会更凶。",
           whyEn: "A frontier lab backed by Chinese industrial capital and a US social giant funding up in the same week: the arms race finances itself in private markets, so the next content-tool price war will be fiercer."
+        },
+        {
+          title: "美联储北京 10/29 凌晨按兵不动：维持 3.75%–4.00%，市场定性「鹰派暂停」，CME 显示 12 月加息概率仍处高位",
+          en: "Fed holds at 3.75%–4.00% at 2:00am Beijing Oct 29: a 'hawkish pause' — CME keeps December hike odds elevated",
+          tag: "美联储 · 利率",
+          date: "10-29",
+          source: "汇通网 / 中国金融信息网",
+          url: "https://www.fx678.com/",
+          why: "9 月加息 25bp 之后的「暂停键」不带任何鸽派暗示，市场把「更高更久」重新写进所有资产定价——内容行业融资与估值预期都要按此重做压力测试。",
+          whyEn: "After September's 25bp hike the hold carries no dovish signal; 'higher for longer' is being re-priced into every asset — rerun funding and valuation scenarios accordingly."
+        },
+        {
+          title: "《三星堆》上映约 5 天票房约 131 万、亏损或超 1,900 万，证券日报/腾讯/虎嗅密集复盘：AI 长片进入「工业化验证期」",
+          en: "Sanxingdui grosses ~¥1.31M in ~5 days, possibly losing ¥19M+; recaps land: AI features enter an industrial stress test",
+          tag: "AI 影视",
+          date: "10-29",
+          source: "证券日报 / 腾讯新闻·电鳗财经 / 虎嗅",
+          url: "https://news.qq.com/",
+          why: "从「AI 能否生成电影」到「AI 能否按院线与分账标准稳定交付」——首部 AI 院线长片的冷遇，把命题从技术问题升级为产品与市场问题。",
+          whyEn: "From 'can AI make a film' to 'can AI deliver at theatrical and revenue-share standards' — the cold run of the first AI feature upgrades the debate from tech to product-market fit."
+        },
+        {
+          title: "万圣节档拉爆北美大盘：上周约 1.21 亿美元（+44%），《玩具熊的五夜后宫》7,800 万夺冠、全球近 1.31 亿",
+          en: "Halloween explodes the North American frame: ~$121M (+44%), Five Nights at Freddy's No. 1 at $78M, ~$131M global",
+          tag: "全球票房",
+          date: "10-28",
+          source: "Gold Derby / Box Office Mojo",
+          url: "https://www.goldderby.com/",
+          why: "烂番茄 25% 却开画 7,800 万——粉丝向恐怖 IP 的「开画引擎」与媒体口碑完全脱钩，档期与粉丝资产的共振比影评更能决定生死。",
+          whyEn: "25% on RT yet a $78M open — the fan-driven horror-IP opening engine has decoupled from reviews; windowing plus fandom beats critic scores."
+        },
+        {
+          title: "AI 音乐分发「平台分化」：Tidal 拒付纯 AI 曲版税、YouTube 标注生成式 AI 歌曲、Meta 新条款 10/30 生效",
+          en: "AI-music distribution splits: TIDAL stops paying full-AI royalties, YouTube labels generative-AI songs, Meta's new terms hit Oct 30",
+          tag: "AI 音乐 · 规则",
+          date: "10-29",
+          source: "Loudest / Law Commentary / Spotify Newsroom",
+          url: "https://newsroom.spotify.com/",
+          why: "平台划线标准从「是否 AI」转向「同意 + 付费」——配乐采购与自产 AI 音乐的分发，都必须先对照平台准入表。",
+          whyEn: "Platforms now gate on 'consent + payment' rather than 'AI or not' — check the distribution-access table before any scoring or self-produced AI music goes out."
+        },
+        {
+          title: "BTC 高位回调：自约 11.6 万回落至约 $112,112（-0.29%），24 小时爆仓约 5.12 亿美元；FOMC 落地后风险博弈延续",
+          en: "Crypto pulls back: BTC slips to ~$112K (-0.29%) from $116K; $512M liquidated in 24h as post-Fed risk games continue",
+          tag: "加密 · 行情",
+          date: "10-29",
+          source: "PANews / Gate 研究院 / BlockBeats",
+          url: "https://coinmarketcap.com/currencies/bitcoin/",
+          why: "总市值 3.881 万亿美元（-1.4%）、恐慌贪婪指数回落至 39–51——高利率环境下加密仍是高 beta 资产，杠杆在决议后被重新定价。",
+          whyEn: "With total cap at $3.881T (-1.4%) and fear-greed easing to 39–51, crypto stays high-beta under high rates; leverage is being repriced after the Fed."
         }
       ],
       global: [
@@ -138,6 +188,46 @@ window.PR_DATA = {
           url: "https://www.bloomberg.com/",
           why: "AI 争论的核心不是技术而是「定价」：数字演员、肖像与声音的使用边界，决定了好莱坞能否在规则内完成自动化迭代——这是全球内容产业都在抄的作业。",
           whyEn: "The real debate is pricing, not technology: how digital likenesses, voices and performances are valued decides whether Hollywood can automate within the rules — homework every content industry is copying."
+        },
+        {
+          title: "万圣节档北美票房重回亿元俱乐部：上周 1.21 亿美元（+44%），《玩具熊的五夜后宫》7,800 万夺冠、全球近 1.31 亿",
+          en: "North America back past $100M: Five Nights at Freddy's leads with $78M; global cume ~$131M",
+          tag: "北美票房",
+          date: "10-28",
+          source: "Gold Derby / Box Office Mojo",
+          url: "https://www.goldderby.com/",
+          why: "好莱坞 10 月尾声靠恐怖 IP 撑台面，CinemaScore A- 但烂番茄仅 25%——粉丝票仓驱动的开画，续作口碑对系列票房寿命的考验要来了。",
+          whyEn: "Hollywood's late-October slate leans on horror IP with an A- CinemaScore but 25% RT — a fandom-driven open now tests whether weak reviews shorten the franchise runway."
+        },
+        {
+          title: "A24 纪录片《你能看见一切》次周末逆势 +25%，10 天累计 4,510 万：秋季最大黑马",
+          en: "A24's 'You Can See Everything' surges +25% in week two, $45.1M in 10 days — fall's biggest surprise",
+          tag: "电影 · 纪录片",
+          date: "10-28",
+          source: "Gold Derby",
+          url: "https://www.goldderby.com/film/2026/street-fighter-box-office-weekend-musk-you-can-see-everything",
+          why: "Theranos/伊丽莎白·霍尔姆斯题材 + Gen Z 观影文化，让纪录片走出罕见的「次周逆跌」——非虚构叙事的院线价值正在重估。",
+          whyEn: "The Theranos/Elizabeth Holmes story plus a Gen-Z wave produced a rare second-week surge — documentary theatrical value is being re-rated."
+        },
+        {
+          title: "DC《泥面人》全球首周末 4,300 万美元领跑新片：身体恐怖 + 万圣节档的类型化改造",
+          en: "DC's 'Clayface' leads new opens with $43M worldwide: body horror meets Halloween windowing",
+          tag: "电影 · 票房",
+          date: "10-28",
+          source: "Box Office Films / Warner Bros. (Box Office Mojo)",
+          url: "https://www.boxofficemojo.com/",
+          why: "北美 3,458 馆开画 2,400 万、CinemaScore A-、口碑在线——把反派 IP 改造成类型恐怖片，比传统续作更稳的「已知宇宙」打法。",
+          whyEn: "$24M from 3,458 screens with A- CinemaScore and solid reviews — genre-reskinning a villain IP is a steadier known-universe play than a plain sequel."
+        },
+        {
+          title: "国家广电总局重点项目、中国×摩洛哥海丝题材微短剧《风起刺桐城》10/29 全球开播，爱奇艺全球同步上线",
+          en: "NRTA-priority China-Morocco micro-series 'Wind Over the Silk City' premieres globally on iQIYI Oct 29",
+          tag: "剧集 · 出海",
+          date: "10-29",
+          source: "爱奇艺 / 东南早报",
+          url: "https://www.iqiyi.com/",
+          why: "以 14 世纪摩洛哥旅行家伊本·白图泰为引、用时空穿越 + 文物守护的结构讲「文明互鉴」——官方话语与全球可分发内容的一次类型化衔接。",
+          whyEn: "Built around 14th-century traveler Ibn Battuta with time-travel and relic-guarding hooks, it packages civilization dialogue as globally distributable content — a template for official-message micro-series going global."
         }
       ],
       ai: [
@@ -180,6 +270,46 @@ window.PR_DATA = {
           url: "https://blog.google/",
           why: "百万级输出上限正在把长文、长音频与整片剧本生成变成「一次 API 调用」级别——对长内容制作管线，这是比参数数更实在的成本拐点。",
           whyEn: "A 1M-token output capacity turns long scripts, long audio and full-script drafts into a single API call — a more tangible cost inflection for long-form pipelines than parameter counts."
+        },
+        {
+          title: "超进化智能获数亿元天使轮（蓝驰领投）：押注具备递归自我改进（RSI）能力的研究型基座模型",
+          en: "HyperVolve raises hundreds of millions RMB in seed (Blue Lake Capital leads) for a recursive self-improving research foundation model",
+          tag: "融资",
+          date: "10-28",
+          source: "腾讯新闻 / 智通财经",
+          url: "https://news.qq.com/",
+          why: "从「模型 + 工具链 + 评测」闭环走向 RSI 自我进化——若研究型 Agent 跑通，内容生产的自动化上限会被整体抬高。",
+          whyEn: "Moving from a model-plus-harness-evaluator loop toward recursive self-improvement: if research agents crack RSI, the ceiling on automated content production rises across the board."
+        },
+        {
+          title: "DiffuSpace 开源扩散语言模型 Clover-35B-A3B-Preview：激活 30 亿参数，生成速度达同尺寸自回归模型 5–10 倍",
+          en: "DiffuSpace open-sources Clover-35B-A3B-Preview: 3B active params, claiming 5–10x speed over same-size autoregressive models",
+          tag: "开源 · 模型",
+          date: "10-28",
+          source: "搜狐 / 科创板日报",
+          url: "https://www.sohu.com/",
+          why: "扩散架构在速度上的代差如果落地为商用推理能力，AI 视频与音乐的长批次成本会再降一档——值得在自建工作流里试跑验证。",
+          whyEn: "If the diffusion speed edge becomes production-grade inference, batched AI video and music costs drop another notch — worth a pilot in your own pipeline."
+        },
+        {
+          title: "Kimi K3 蝉联全球最大开源模型：Harvey 基于其发布法律行业模型 Tenet；月之暗面 Pre-IPO 估值约 500 亿美元、推进 2027 Q1 赴港",
+          en: "Kimi K3 stays the largest open model; Harvey ships legal model Tenet on it; Moonshot weighs ~$50B pre-IPO with HK listing in Q1 2027",
+          tag: "模型 · 融资",
+          date: "10-28",
+          source: "证券时报网",
+          url: "https://www.stcn.com/",
+          why: "开放权重被行业头部客户拿来落行业应用、资本估值逼近海外一线——开源模型的商业化循环正在闭合，选型判断要每季度重审。",
+          whyEn: "Open-weights models powering tier-1 industry apps while the lab nears global-scale valuation: the open-source commercial loop is closing — refresh stack judgments quarterly."
+        },
+        {
+          title: "决策模型吸金：TypeSafe AI 完成 8.7 亿美元 A 轮（a16z 领投），估值 75 亿美元，Jev 据称已被约 1/3 财富 500 强使用",
+          en: "Decision-model money: TypeSafe's Jev closes an $870M Series A (a16z-led) at $7.5B; ~1/3 of the Fortune 500 reportedly use it",
+          tag: "资本 · 智能体",
+          date: "10-26",
+          source: "腾讯证券 / 企服科学",
+          url: "https://news.qq.com/",
+          why: "「AI 的钱开始为可靠投票」：非文本、嵌入系统的机器决策模型比聊天式 Agent 更接近生产力闭环，制作调度与排期工具会向它靠拢。",
+          whyEn: "Money now votes for reliability: machine-native decision models embedded in systems sit closer to a productivity loop than chatbots — scheduling and PM tools will converge on them."
         }
       ],
       aifilm: [
@@ -202,6 +332,46 @@ window.PR_DATA = {
           url: "https://www.sagaftra.org/",
           why: "AI 长片要进入好莱坞体系，数字演员的「授权书」是硬门槛：谁拥有形象、如何分账、能否换脸重训，都是立项前必须写进合同的条款。",
           whyEn: "For AI features to play in the Hollywood system, the digital-performer license is a hard gate: who owns the likeness, how revenue splits, whether reshoots re-render — all must be contracted before greenlight."
+        },
+        {
+          title: "阿里题材 AI 纪录长片《G.O.A.T.》10/29 巴哈马首映：人类主导研究/编剧/事实核查，AI 仅作动画历史重演辅助",
+          en: "Ali-themed AI docudrama 'G.O.A.T.' premieres in Nassau Oct 29 — humans own research/script/fact-check, AI assists animated re-enactments only",
+          tag: "AI 长片 · 首映",
+          date: "10-29",
+          source: "UAI Artists 官方新闻稿",
+          url: "https://www.uaiartists.com/",
+          why: "选在阿里职业首战 66 周年、又落在其生涯最后一战所在地纳首映，范式与国内《三星堆》如出一辙——「人主导、AI 执行」正成为 AI 长片的国际共识。",
+          whyEn: "Timed to the 66th anniversary of Clay's pro debut and staged where his last fight took place, its human-led, AI-executed formula mirrors Sanxingdui — an international consensus on AI features is forming."
+        },
+        {
+          title: "《三星堆》遇冷复盘持续：上映约 5 天票房约 131 万、亏损或超 1,900 万，业界将重心转向「AI 能否稳定交付」",
+          en: "Sanxingdui recaps continue: ~¥1.31M in ~5 days, a possible ¥19M+ loss; the industry shifts to 'can AI deliver reliably'",
+          tag: "AI 院线 · 复盘",
+          date: "10-29",
+          source: "腾讯新闻·电鳗财经 / 证券日报 / 虎嗅",
+          url: "https://news.qq.com/",
+          why: "从爱奇艺《灵魂摆渡·浮生梦》分账破千万到《三星堆》院线受冷——平台分账与院线票房两套标准下，AI 内容的生产交付纪律正被重新定义。",
+          whyEn: "From an iQIYI AI drama breaking ¥10M in revenue sharing to Sanxingdui's cold theatrical run, two delivery standards are redefining how AI content must be made."
+        },
+        {
+          title: "3 人团队约 3 个月做出 117 分钟 AI 动画片《我能听见星星的声音》上线 YouTube：超 1 万次 AI 生成尝试",
+          en: "A 3-person team ships a 117-minute AI animated film, 'I Can Hear the Song of the Stars', to YouTube in ~3 months",
+          tag: "AI 动画 · 独立创作",
+          date: "10-28",
+          source: "SoaplandTV",
+          url: "https://www.youtube.com/",
+          why: "独立单元第一次摸到院线时长的 AI 长片：Seedance + MiniMax 生视频 + AI 配乐，人类保留故事、分镜与人设主权——小队产能上限被改写。",
+          whyEn: "An indie unit hits feature length for the first time: Seedance and MiniMax video with AI scoring, while humans keep story, storyboard and design rights — squad-level capacity has been rewritten."
+        },
+        {
+          title: "《三星堆》马来西亚同步上映、14 个国家和地区洽谈海外发行：AI 长片出海渠道开闸",
+          en: "Sanxingdui screens simultaneously in Malaysia with 14 territories in talks: AI-film export channels open",
+          tag: "AI 出海",
+          date: "10-29",
+          source: "上海证券报 / 网易",
+          url: "https://www.163.com/dy/article/L8NFQHFJ0552C2FY.html",
+          why: "首部获「龙标」的 AI 长片同步出海、博纳下一部《计划外：广寒行动》已定档 2027 上半年——发行窗口比单部票房更值得跟踪。",
+          whyEn: "The first AI feature with a mainland release license ships overseas in sync, and Bona's next AI title (Operation Moonfall) targets 2027 H1 — distribution channels matter more than any single gross."
         }
       ],
       music: [
@@ -244,6 +414,46 @@ window.PR_DATA = {
           url: "https://smartlinksapp.com/ai-music-distribution-rules",
           why: "分发端在「收不收、怎么标、给不给钱」上已经分层：交付配乐前先查这张表，比事后下架重做便宜得多。",
           whyEn: "Distribution has fully stratified by admit/label/pay: checking this table before delivery is far cheaper than a takedown-and-redo later."
+        },
+        {
+          title: "YouTube Music 10 月中旬起为生成式 AI 歌曲加注披露：不降权不扣费，但量产 AI 内容无法进入 Partner Program 获利",
+          en: "YouTube Music labels generative-AI songs from mid-October: disclosure without demotion, but mass-produced AI can't monetize in the Partner Program",
+          tag: "平台规则",
+          date: "10-16",
+          source: "Loudest / The iBulletin",
+          url: "https://loudest.digital/",
+          why: "「披露即可、量产不赚钱」组合拳，把 AI 内容按「是否规模化套利」而非「是否用 AI」来划线——发布与运营策略要跟着改。",
+          whyEn: "'Disclose-and-keep, scale-and-lose' gates AI by mass arbitrage rather than by AI usage — adjust release and operations strategy accordingly."
+        },
+        {
+          title: "Deezer 称每天收到约 9 万首全 AI 曲目、已移出推荐超 4,200 万首；Tidal 自 7/15 起对完全 AI 生成作品不发版税",
+          en: "Deezer sees ~90K full-AI tracks a day and pulled 42M+ from recommendations; TIDAL stopped royaltying fully-AI works on July 15",
+          tag: "平台 · 版税",
+          date: "10-20",
+          source: "smartlinksapp / Law Commentary",
+          url: "https://newsroom.spotify.com/",
+          why: "「版税资格 + 推荐准入」双轨收紧，「AI 音乐能否赚钱」的答案正被平台逐家写死——分发前的准入自查是配乐工作新必修课。",
+          whyEn: "Royalty eligibility plus recommendation access are both tightening; platforms are answering 'can AI music make money' one by one — access checks before delivery are now mandatory for composers."
+        },
+        {
+          title: "Spotify 与 Believe、TuneCore 上线 AI 翻唱/改编授权付费：两步确认同意、播放为原作产生版税",
+          en: "Spotify, Believe and TuneCore ship licensed AI-cover tools: two-step consent, plays generating royalties for the original",
+          tag: "授权 · 商业化",
+          date: "10-20",
+          source: "Spotify Newsroom",
+          url: "https://newsroom.spotify.com/",
+          why: "把机器辅助的粉丝创作收编为 Premium 增值服务、并让原作权利人分账——「同意 + 付费」正在成为 AI 音乐商业化的主航道。",
+          whyEn: "Turning machine-assisted fan creation into a Premium add-on while sharing royalties with originals — 'consent + payment' is becoming the mainstream AI-music business model."
+        },
+        {
+          title: "Meta 新条款 10/30 生效：允许自动化抓取商业用户网站「任何内容」用于 AI 训练，robots.txt 效力遭业界质疑",
+          en: "Meta's terms take effect Oct 30: automated scraping of business users' sites 'for any content' to train AI; robots.txt power questioned",
+          tag: "版权 · 合规",
+          date: "10-17",
+          source: "Law Commentary / 科技快讯",
+          url: "https://www.ynet.com/",
+          why: "一面是平台给 AI 音乐划「同意 + 付费」红线，一面是巨头用条款扩权抓取训练数据——合规版图正围绕数据资产被重绘。",
+          whyEn: "Platforms draw the AI-music line on consent-and-payment while Meta expands scraping rights by terms — the compliance map is being redrawn around data assets."
         }
       ],
       world: [
@@ -286,6 +496,46 @@ window.PR_DATA = {
           url: "https://news.163.com/",
           why: "「边打边谈」进入外交深水区：若 11 月三方会谈成型，欧洲能源价格与东欧拍摄地成本可能出现拐点，值得列入明年预算的情景假设。",
           whyEn: "Fight-and-talk is deepening: if the November trilateral happens, European energy and Eastern-European location costs could inflect — worth a scenario line in next year's budget."
+        },
+        {
+          title: "今晚 24 时国内成品油迎年内第 21 轮调价窗口：机构预计每吨上调约 410 元（每升约 +0.23–0.31 元），或创年内新高",
+          en: "China's 21st fuel-price window at 24:00 tonight: brokers see a ~¥410/ton increase (≈¥0.23–0.31/L), possibly the year's largest",
+          tag: "能源 · 国内",
+          date: "10-29",
+          source: "金联创 / 卓创资讯（汇通网）",
+          url: "https://news.fx678.com/202610280820169115.shtml",
+          why: "10 月计价周期被中东局势整体推高，单日回落抵不过一揽子均价上行——能源价格的结构性上移会沿运费与片场账单持续传导。",
+          whyEn: "October's pricing window rode the full Middle-East risk premium; one down day can't offset the blended average — structural energy creep flows into freight and location-power bills."
+        },
+        {
+          title: "高盛：中东与俄罗斯炼厂停产合计较正常多约 580 万桶/日、超 9 月最坏情景；IEA 署长警示油价逼近每桶 120 美元",
+          en: "Goldman: Middle-East and Russia refinery outages run ~5.8M bbl/d above normal, past September's worst case; IEA chief warns crude nears $120",
+          tag: "能源 · 原油",
+          date: "10-29",
+          source: "汇通网 / Energy Intelligence",
+          url: "https://news.fx678.com/202610280820169115.shtml",
+          why: "全球柴油价格接近冲突前两倍、紧张预计持续至 2027，平均原油运费涨至每桶 24 美元创纪录——内容制作预算里的物流与差旅项要重估。",
+          whyEn: "Diesel trades near twice its pre-crisis level through 2027 and average crude freight hit a record $24/bbl — reprice the logistics and travel lines of every production budget."
+        },
+        {
+          title: "美俄磋商能源筹码：洽谈美企重返俄远东油气、「友谊输油管道」对欧供油重启；德国反对绕开欧乌单独拍板",
+          en: "US-Russia energy bargaining intensifies: talk of US firms returning to Russian Far-East energy and a Druzhba restart for Europe; Germany rejects side deals",
+          tag: "外交 · 能源",
+          date: "10-29",
+          source: "新浪财经 / 环球时报",
+          url: "https://finance.sina.com.cn/",
+          why: "美国已发通用许可、暂停对俄柴油相关制裁至 2027/4，11 月阿布扎比美俄乌三方会谈待启——能源制裁的松紧直接决定欧洲片场的能源成本。",
+          whyEn: "A US general license already pauses Russian-diesel sanctions into April 2027 and an Abu Dhabi trilateral is expected in November — sanction toggles directly set European filming energy costs."
+        },
+        {
+          title: "中东风险溢价反复：市场传闻美或在 11/3 中期选举后恢复对伊打击；胡塞持续袭扰沙特能源设施与红海航道",
+          en: "Middle-East risk premium churns: market talk of post-election (Nov 3) US strikes on Iran; Houthis keep hitting Saudi energy sites and Red Sea shipping",
+          tag: "地缘 · 中东",
+          date: "10-29",
+          source: "汇通网 / 新浪财经",
+          url: "https://news.fx678.com/202610280820169115.shtml",
+          why: "霍尔木兹 10 月袭击至少 30 起、通航不稳支撑保费与运费高企——地缘溢价不会快速消退，拍摄地比价要把保险与绕航成本计入。",
+          whyEn: "With at least 30 Hormuz incidents in October and unstable transit, insurance and freight stay high — price the geopolitical premium into location comparisons."
         }
       ],
       finance: [
@@ -358,393 +608,7 @@ window.PR_DATA = {
           url: "https://finance.eastmoney.com/a/202610293913768095.html",
           why: "转债随正股普跌，半导体与算力链跌幅居前，银行等防御方向相对抗跌——债底保护在回调中重新显现，题材转债波动远大于指数。",
           whyEn: "Convertibles followed the equity slide with semis-led losses while bank-linked bonds held; debt-floor protection reasserts in drawdowns and thematic convertibles swing far more than the index."
-        }
-      ],
-      english: [
-        {
-          title: "入门 · 读懂美股收盘句：基数 + points / percent",
-          en: "Beginner · Reading a US market close: cardinal numbers + points/percent",
-          tag: "入门 BEGINNER",
-          date: "10-29",
-          source: "原创学习卡 · 例句取自当日美股收盘报道",
-          url: "https://www.chinanews.com.cn/",
-          why: "句式：The Dow rose 97.53 points, or 0.19%, to 52,475.10.（道指上涨 97.53 点，涨幅 0.19%，报收 52,475.10。）掌握数字结构：涨跌动词（rose/fell）+ points（点位）+ or + percent（百分比）+ to + 收盘点位。练习时把 rose 换成 slipped/paced，方向与语气就变了。",
-          whyEn: "'The Dow rose 97.53 points, or 0.19%, to 52,475.10.' Master the anatomy of a close: price verb + points + 'or' + percent + 'to' + close. Swap 'rose' for 'slipped' or 'eased' to change direction and tone."
         },
-        {
-          title: "进阶 · 拆解美联储决议句：voted 10-to-2 to hold / with two dissents",
-          en: "Intermediate · Parsing the Fed line: voted 10-to-2 to hold / with two dissents",
-          tag: "进阶 INTERMEDIATE",
-          date: "10-29",
-          source: "原创学习卡 · 例句取自当日 FOMC 报道",
-          url: "https://www.fx678.com/",
-          why: "原句：The Fed voted 10-to-2 to hold rates steady at 3.75%–4.00%, with Cook and Hammack dissenting in favor of a quarter-point hike.（美联储以 10 比 2 维持利率于 3.75%–4.00% 不变，库克与哈马克异议支持加息 25 个基点。）关键词：vote + 票数（to）+ 决议、rate steady、dissenting in favor of。逻辑：先结果后异议，异议是市场的信号源。",
-          whyEn: "'The Fed voted 10-to-2 to hold rates at 3.75%–4.00%, with Cook and Hammack dissenting in favor of a quarter-point hike.' Pattern: vote + tally + to + decision, then the dissents — dissents, not the headline, are the signal traders trade."
-        },
-        {
-          title: "高级 · 精读美债破 5% 长句：with 复合结构 + 现在分词 + 让步从句",
-          en: "Advanced · The 5% Treasury sentence: with-clauses, present participles, concessives",
-          tag: "高级 ADVANCED",
-          date: "10-29",
-          source: "原创学习卡 · 例句综合当日美债与存储行情",
-          url: "https://www.wallstreetcn.com/",
-          why: "长句：With the 10-year yield breaking above 5% and storage-chip makers soaring 5%–13%, investors are betting that the Fed's 10-2 hold — despite its hawkish undertone — still leaves room for AI-led earnings to outrun borrowing costs. 结构拆分：with + 名词 + 现在分词（breaking/soaring）＝背景双因素；主句 investors are betting that…；让步短语 despite its hawkish undertone 插在破折号中；结果从句 still leaves room for…。仿写：With production costs rising and AI pipelines getting cheaper, studios are betting that efficiency gains can outrun their financing headwinds.",
-          whyEn: "Long sentence: 'With the 10-year yield breaking above 5% and storage-chip makers soaring 5%–13%, investors are weighing the Fed's 10-2 hold — despite its hawkish undertone — against AI-led growth.' Structure: 'with + noun + participle' builds two background clauses; the main clause carries the verdict; the parenthetical 'despite…' adds a concessive tone. Drill: 'With production costs rising and AI pipelines getting cheaper, studios are betting efficiency can outrun financing headwinds.'"
-        }
-      ],
-      xiaohongshu: [
-        {
-          title: "10/29 财经热点进小书：美股三连涨、存储芯片暴涨与 AI 算力叙事，真实复盘比 AI 洗稿更吃香",
-          en: "Finance trends hit Xiaohongshu Oct 29: honest recaps of the stock rally, storage chips and AI compute outperform AI-washed reposts",
-          tag: "内容选题观察",
-          date: "10-29",
-          source: "小红书运营观察 × 当日行情",
-          url: "https://www.xiaohongshu.com/",
-          why: "平台对 AI 批量同质化零容忍、真实标注是硬性要求：当天的大热点是天然选题库，但只有真实交易截图、一手复盘与原创观点能在社区里跑出来。",
-          whyEn: "With platform rules demanding labels and rejecting batch AI content, today's live market events are a huge topic pool — but only real screenshots, first-hand recaps and original takes will actually run on the platform."
-        },
-        {
-          title: "AI 配乐入门的避坑选题：平台规则表刷屏背后，是「训练来源 + 标签 + 变现资质」三张清单",
-          en: "A pitfall-proof topic for AI-score newbies: behind the platform-rules chart are three checklists — training sources, labels and monetization eligibility",
-          tag: "AI 音乐 · 避坑",
-          date: "10-29",
-          source: "小红书运营观察 × smartlinksapp 规则表",
-          url: "https://smartlinksapp.com/ai-music-distribution-rules",
-          why: "把 AI 音乐分发规则表做成「一张图三清单」的笔记，比单纯转述新闻更有收藏价值；真实踩坑经验（被下架、没资格分成）永远是社区高赞内容。",
-          whyEn: "Turning the platform AI-music rules into a one-picture, three-checklist note out-earns reposting news; real war stories (takedowns, no-payout shocks) always win the community's likes."
-        }
-      ]
-    },
-    {
-      date: "2026-10-29",
-      batch: "每日更新",
-      metrics: [
-        { label: "美联储 10/29 凌晨", value: "按兵不动", note: "利率 3.75%–4.00% · 鹰派暂停" },
-        { label: "美股 10/28(美东)", value: "三大指数续创新高", note: "标普 +0.23% · 纳指 +0.80%" },
-        { label: "BTC 当日", value: "$112,112", note: "-0.29% · PANews" },
-        { label: "ETH 当日", value: "约 $4,000", note: "高位震荡 · Gate" },
-        { label: "A股 10/29 收盘", value: "沪指 3,689.34", note: "深成指 -0.97% · 创业板 -1.43%" },
-        { label: "成品油 10/29 24时", value: "预计上调 ¥410/吨", note: "或创年内新高 · 金联创" }
-      ],
-      trends: {
-        ai: {
-          cn: "AI 资本市场与模型双线提速：超进化智能获数亿元天使轮（蓝驰领投），押注具备递归自我改进（RSI）能力的研究型基座模型；DiffuSpace 开源扩散语言模型 Clover-35B-A3B-Preview（激活 30 亿参数，生成速度约为同尺寸自回归模型的 5–10 倍）；月之暗面 Kimi K3 蝉联全球最大开源模型、Harvey 基于其发布法律大模型 Tenet，Pre-IPO 估值约 500 亿美元并推进 2027 Q1 赴港。制作人视角：从「聊天框」到「机器原生决策模型」，AI 落点正从问答转向生产——每季度都要重新评估内容工具链选型。",
-          en: "AI capital and models both accelerated: HyperVolve raised a hundreds-of-millions RMB seed round (led by Blue Lake Capital) for a recursive self-improving research foundation model; DiffuSpace open-sourced Clover-35B-A3B-Preview, a dLLM with 3B active parameters claiming 5–10x generation speed; Moonshot's Kimi K3 stays the world's largest open model, Harvey built its legal model Tenet on top, and the lab eyes a ~$50B pre-IPO valuation with an HK listing targeted for Q1 2027. Producer angle: as AI shifts from chat to machine-native decision models, re-scope your content toolchain every quarter."
-        },
-        global: {
-          cn: "万圣节档把北美大盘拉回亿元俱乐部：上周约 1.21 亿美元（+44%），《玩具熊的五夜后宫》开画 7,800 万登顶（全球近 1.31 亿，烂番茄 25% 但 CinemaScore A-）；A24 纪录片《你能看见一切》次周末逆势 +25%、10 天累计 4,510 万成为秋季最大黑马；DC《泥面人》全球首周末 4,300 万领跑新片。中国端，广电总局重点项目、中国×摩洛哥海丝题材微短剧《风起刺桐城》10/29 全球开播。制作人视角：粉丝向 IP 的「开画爆发与口碑崩塌」同框 + 纪录片的逆生长，说明档期与类型错配比内容本身更决定生死。",
-          en: "Halloween lifted North America past $100M: last weekend grossed ~$121M (+44% WoW) as Five Nights at Freddy's opened to $78M (global ~$131M; 25% RT but A- CinemaScore); A24's You Can See Everything gained +25% in week two to $45.1M in 10 days — fall's biggest surprise; DC's Clayface led new opens with $43M worldwide. In China, the NRTA-priority China-Morocco Silk Road micro-series Wind Over the Silk City premiered globally on Oct 29. Producer angle: the split between fan-IP opening and review collapse, plus a documentary surging, shows window-and-genre mismatch can outweigh raw content quality."
-        },
-        aifilm: {
-          cn: "AI 长片进入「压力测试周」：国内首部 AI 院线长片《三星堆：未来往事》上映 5 天票房约 131 万、片方分账仅 40 余万、亏损或超 1,900 万，证券日报/腾讯/虎嗅密集复盘——行业重心从「AI 能否生成画面」转向「能否按院线与分账标准稳定交付」；同一周，阿里题材 AI 纪录长片《G.O.A.T.》10/29 在巴哈马全球首映（人类主导研究与事实核查、AI 仅作动画重演辅助），日本三人团队用约 3 个月做出 117 分钟的 AI 动画长片上线 YouTube；《三星堆》同步在马来西亚上映、14 国洽商海外发行。制作人视角：全球 AI 长片正在同一分水岭两侧对齐——技术不再是门槛，产品化与发行才是。",
-          en: "AI features enter a stress-test week: China's first AI theatrical feature Sanxingdui grossed ~¥1.31M in five days with only ¥400K+ to its distributor and a possible ¥19M+ loss — recaps from Securities Daily, Tencent News and Hupu reframe the question from 'can AI make pictures' to 'can it deliver at theatrical and revenue-share standards'; the same week, the Ali-themed AI docudrama G.O.A.T. premiered in Nassau (humans own research and fact-checking; AI only assists animated re-enactments), a three-person Japanese team shipped a 117-minute AI animated film to YouTube in ~3 months, and Sanxingdui screens in Malaysia with 14 territories in talks. Producer angle: the two sides of the global divide are aligning — technology is no longer the gate; productization and distribution are."
-        },
-        music: {
-          cn: "AI 音乐分发规则进入「平台分化期」：YouTube Music 10 月中旬起为生成式 AI 歌曲加注披露（披露不降权、量产内容无法进 Partner Program 获利）；Deezer 据称每天收到约 9 万首全 AI 曲目、已移出推荐超 4,200 万首；Tidal 自 7/15 起对完全 AI 生成曲目不发版税。Spotify 则与 Believe、TuneCore 推出 AI 翻唱/改编授权付费工具（两步同意 + 播放为原作产生版税）——平台划线的标准是「同意 + 付费」而非「是否 AI」。制作人视角：2026 年的配乐采购只有一张安全牌——发行前先查平台准入表与授权条款。",
-          en: "AI-music distribution is splitting platform by platform: since mid-October YouTube Music labels generative-AI songs (disclosure without demotion, but mass-produced AI content can't monetize via the Partner Program); Deezer reportedly receives ~90K full-AI tracks a day and has pulled 42M+ from recommendations; TIDAL stopped paying royalties on fully-AI works in July. Spotify, Believe and TuneCore simultaneously shipped licensed AI-cover tools (two-step consent; plays generate royalties for originals) — platforms gate on 'consent + payment,' not 'AI or not.' Producer angle: in 2026 the cheapest compliance is checking each platform's access table and license terms before delivering a score."
-        },
-        xiaohongshu: {
-          cn: "小红书 10 月 AI 治理继续加码：AI 内容第二轮存量巡检覆盖医美、美妆、房产、教育四大赛道，AI 生成图文、AI 改写、AI 虚拟实拍均须勾选「含 AI 生成内容」标签，漏标首次下架、多次隐瞒扣信用分并限制蒲公英接单与聚光投流；官方披露 7–9 月处置 AI 魔改、毒动画超 12 万篇，自进化语义识别体系每天学习超 2,000 个新暗语。真实拍摄、真实体验、真实观点仍是流量入场券——AI 只能做工具，不能做人设。",
-          en: "Xiaohongshu keeps tightening AI governance in October: a second historical-content audit covers medical/aesthetics, beauty, real estate and education, requiring an explicit 'AI-generated content' tag for AI text, rewrites and virtual photos — omission means takedown, and repeat offences dock credit and restrict dandelion and ad budgets; official data shows 120K+ AI-tampered/toxic animation posts removed in Q3, with a self-evolving system that learns 2,000+ new coded words daily. Real footage, real experience and real opinions remain the entry ticket to traffic — AI is a tool, never a persona."
-        },
-        world: {
-          cn: "能源与地缘是 10/29 主线：今晚 24 时国内成品油迎年内第 21 轮调价窗口，机构预计每吨上调约 410 元（每升约 +0.23–0.31 元），或创年内新高；高盛测算中东与俄罗斯炼厂停产合计超出正常水平约 580 万桶/日，已超过其 9 月最坏情景，IEA 署长警示油价正逼近每桶 120 美元、柴油紧张或延续至 2027——全球平均原油运费已涨至每桶 24 美元的历史纪录；外交面，美俄磋商将美企重返俄远东油气与重启「友谊输油管道」纳入议程，德国反对绕过欧乌单独拍板，11 月阿布扎比美俄乌三方会谈正在筹备。制作人视角：油价高企通过片场能源、运费与差旅三条线传导，「地缘预算」要写进年度制作成本。",
-          en: "Energy and geopolitics dominate Oct 29: at 24:00 China opens its 21st fuel-price round, with brokers forecasting a ~¥410/ton increase (≈¥0.23–0.31/L) that could be the year's biggest; Goldman estimates Middle East and Russia refinery outages run ~5.8M bbl/d above normal — past its September worst case — the IEA chief warns crude is approaching $120 with diesel tightness possibly lasting into 2027, and average global crude freight hit a record $24/bbl; diplomatically, US-Russia talks weigh US firms' return to the Russian Far East and a Druzhba restart, Germany rejects side deals without Europe and Ukraine, and an Abu Dhabi US-Ukraine-Russia trilateral is being prepared for November. Producer angle: high oil cuts into production via location power, freight and travel — write a 'geopolitical budget' line."
-        },
-        finance: {
-          cn: "10/29 凌晨美联储按兵不动、维持 3.75%–4.00%，但被定性为「鹰派暂停」：主席沃什不给鸽派信号，CME FedWatch 显示 12 月加息概率维持约八成上下的高位，决议前美元稳守两周高位 102.40 附近。美股（美东 10/28）三大指数续创历史新高：标普 +0.23%、纳指 +0.80%，AI 反弹延续；A股 10/29 收盘分化：沪指 3,689.34 持平、深成指 -0.97%、创业板 -1.43%。加密侧：BTC 约 $112,112（-0.29%，自 11.6 万回落）、ETH 约 $3,968–4,025，总市值 3.881 万亿美元（-1.4%），24 小时爆仓约 13.7 万人、5.12 亿美元，恐慌贪婪指数回落至 39–51。制作人视角：利率「按兵不动」与美债 5% 上方的定价天花板并存，全球风险资产的估值中枢继续承压——内容行业融资窗口请按「更久更高」做压力测试。",
-          en: "The Fed held at 3.75%–4.00% early Oct 29 but the market read was a 'hawkish pause': Chair Warsh offered no dovish signals, CME FedWatch keeps December hike odds around 80%, and the dollar had held its two-week high near 102.40. US stocks (Oct 28 ET) closed at fresh records: S&P +0.23%, Nasdaq +0.80%, extending the AI rebound; A-shares closed mixed Oct 29: Shanghai 3,689.34 flat, Shenzhen -0.97%, ChiNext -1.43%. Crypto pulled back: BTC ~$112,112 (-0.29%, down from $116K), ETH ~$3,968–4,025, total cap $3.881T (-1.4%), ~137K traders / $512M liquidated in 24h, fear-greed easing to 39–51. Producer angle: a hold Fed coexists with a valuation ceiling above 5% — stress-test content funding windows for 'higher for longer.'"
-        },
-        english: {
-          cn: "本期英语学习三档递进、与当日行情新闻联动：入门用「简单过去时 + 区间介词」读懂 BTC 从 11.6 万回落至约 11.2 万的行情句；进阶拆解 FOMC「按兵不动但鹰派基调」的转折句，掌握 hold rates steady / strike a tone / far from off the table；高级精读美债 5% 关口与「更久更高」资金成本的长句，吃透 with 复合结构、被动进行时与连字符短语。",
-          en: "English Daily, three progressive levels tied to today's market news: Beginner reads a BTC pullback line ($116K → ~$112K) with simple past + range prepositions; Intermediate parses the FOMC 'held steady but hawkish' sentence, mastering hold rates steady / strike a tone / far from off the table; Advanced deconstructs a 5%-Treasury sentence built on with-clauses, passive progressive and the hyphenated phrase 'higher-for-longer.'"
-        }
-      },
-      brief: [
-        {
-          title: "美联储北京 10/29 凌晨按兵不动：维持 3.75%–4.00%，市场定性「鹰派暂停」，CME 显示 12 月加息概率仍处高位",
-          en: "Fed holds at 3.75%–4.00% at 2:00am Beijing Oct 29: a 'hawkish pause' — CME keeps December hike odds elevated",
-          tag: "美联储 · 利率",
-          date: "10-29",
-          source: "汇通网 / 中国金融信息网",
-          url: "https://www.fx678.com/",
-          why: "9 月加息 25bp 之后的「暂停键」不带任何鸽派暗示，市场把「更高更久」重新写进所有资产定价——内容行业融资与估值预期都要按此重做压力测试。",
-          whyEn: "After September's 25bp hike the hold carries no dovish signal; 'higher for longer' is being re-priced into every asset — rerun funding and valuation scenarios accordingly."
-        },
-        {
-          title: "《三星堆》上映约 5 天票房约 131 万、亏损或超 1,900 万，证券日报/腾讯/虎嗅密集复盘：AI 长片进入「工业化验证期」",
-          en: "Sanxingdui grosses ~¥1.31M in ~5 days, possibly losing ¥19M+; recaps land: AI features enter an industrial stress test",
-          tag: "AI 影视",
-          date: "10-29",
-          source: "证券日报 / 腾讯新闻·电鳗财经 / 虎嗅",
-          url: "https://news.qq.com/",
-          why: "从「AI 能否生成电影」到「AI 能否按院线与分账标准稳定交付」——首部 AI 院线长片的冷遇，把命题从技术问题升级为产品与市场问题。",
-          whyEn: "From 'can AI make a film' to 'can AI deliver at theatrical and revenue-share standards' — the cold run of the first AI feature upgrades the debate from tech to product-market fit."
-        },
-        {
-          title: "万圣节档拉爆北美大盘：上周约 1.21 亿美元（+44%），《玩具熊的五夜后宫》7,800 万夺冠、全球近 1.31 亿",
-          en: "Halloween explodes the North American frame: ~$121M (+44%), Five Nights at Freddy's No. 1 at $78M, ~$131M global",
-          tag: "全球票房",
-          date: "10-28",
-          source: "Gold Derby / Box Office Mojo",
-          url: "https://www.goldderby.com/",
-          why: "烂番茄 25% 却开画 7,800 万——粉丝向恐怖 IP 的「开画引擎」与媒体口碑完全脱钩，档期与粉丝资产的共振比影评更能决定生死。",
-          whyEn: "25% on RT yet a $78M open — the fan-driven horror-IP opening engine has decoupled from reviews; windowing plus fandom beats critic scores."
-        },
-        {
-          title: "AI 音乐分发「平台分化」：Tidal 拒付纯 AI 曲版税、YouTube 标注生成式 AI 歌曲、Meta 新条款 10/30 生效",
-          en: "AI-music distribution splits: TIDAL stops paying full-AI royalties, YouTube labels generative-AI songs, Meta's new terms hit Oct 30",
-          tag: "AI 音乐 · 规则",
-          date: "10-29",
-          source: "Loudest / Law Commentary / Spotify Newsroom",
-          url: "https://newsroom.spotify.com/",
-          why: "平台划线标准从「是否 AI」转向「同意 + 付费」——配乐采购与自产 AI 音乐的分发，都必须先对照平台准入表。",
-          whyEn: "Platforms now gate on 'consent + payment' rather than 'AI or not' — check the distribution-access table before any scoring or self-produced AI music goes out."
-        },
-        {
-          title: "BTC 高位回调：自约 11.6 万回落至约 $112,112（-0.29%），24 小时爆仓约 5.12 亿美元；FOMC 落地后风险博弈延续",
-          en: "Crypto pulls back: BTC slips to ~$112K (-0.29%) from $116K; $512M liquidated in 24h as post-Fed risk games continue",
-          tag: "加密 · 行情",
-          date: "10-29",
-          source: "PANews / Gate 研究院 / BlockBeats",
-          url: "https://coinmarketcap.com/currencies/bitcoin/",
-          why: "总市值 3.881 万亿美元（-1.4%）、恐慌贪婪指数回落至 39–51——高利率环境下加密仍是高 beta 资产，杠杆在决议后被重新定价。",
-          whyEn: "With total cap at $3.881T (-1.4%) and fear-greed easing to 39–51, crypto stays high-beta under high rates; leverage is being repriced after the Fed."
-        }
-      ],
-      global: [
-        {
-          title: "万圣节档北美票房重回亿元俱乐部：上周 1.21 亿美元（+44%），《玩具熊的五夜后宫》7,800 万夺冠、全球近 1.31 亿",
-          en: "North America back past $100M: Five Nights at Freddy's leads with $78M; global cume ~$131M",
-          tag: "北美票房",
-          date: "10-28",
-          source: "Gold Derby / Box Office Mojo",
-          url: "https://www.goldderby.com/",
-          why: "好莱坞 10 月尾声靠恐怖 IP 撑台面，CinemaScore A- 但烂番茄仅 25%——粉丝票仓驱动的开画，续作口碑对系列票房寿命的考验要来了。",
-          whyEn: "Hollywood's late-October slate leans on horror IP with an A- CinemaScore but 25% RT — a fandom-driven open now tests whether weak reviews shorten the franchise runway."
-        },
-        {
-          title: "A24 纪录片《你能看见一切》次周末逆势 +25%，10 天累计 4,510 万：秋季最大黑马",
-          en: "A24's 'You Can See Everything' surges +25% in week two, $45.1M in 10 days — fall's biggest surprise",
-          tag: "电影 · 纪录片",
-          date: "10-28",
-          source: "Gold Derby",
-          url: "https://www.goldderby.com/film/2026/street-fighter-box-office-weekend-musk-you-can-see-everything",
-          why: "Theranos/伊丽莎白·霍尔姆斯题材 + Gen Z 观影文化，让纪录片走出罕见的「次周逆跌」——非虚构叙事的院线价值正在重估。",
-          whyEn: "The Theranos/Elizabeth Holmes story plus a Gen-Z wave produced a rare second-week surge — documentary theatrical value is being re-rated."
-        },
-        {
-          title: "DC《泥面人》全球首周末 4,300 万美元领跑新片：身体恐怖 + 万圣节档的类型化改造",
-          en: "DC's 'Clayface' leads new opens with $43M worldwide: body horror meets Halloween windowing",
-          tag: "电影 · 票房",
-          date: "10-28",
-          source: "Box Office Films / Warner Bros. (Box Office Mojo)",
-          url: "https://www.boxofficemojo.com/",
-          why: "北美 3,458 馆开画 2,400 万、CinemaScore A-、口碑在线——把反派 IP 改造成类型恐怖片，比传统续作更稳的「已知宇宙」打法。",
-          whyEn: "$24M from 3,458 screens with A- CinemaScore and solid reviews — genre-reskinning a villain IP is a steadier known-universe play than a plain sequel."
-        },
-        {
-          title: "国家广电总局重点项目、中国×摩洛哥海丝题材微短剧《风起刺桐城》10/29 全球开播，爱奇艺全球同步上线",
-          en: "NRTA-priority China-Morocco micro-series 'Wind Over the Silk City' premieres globally on iQIYI Oct 29",
-          tag: "剧集 · 出海",
-          date: "10-29",
-          source: "爱奇艺 / 东南早报",
-          url: "https://www.iqiyi.com/",
-          why: "以 14 世纪摩洛哥旅行家伊本·白图泰为引、用时空穿越 + 文物守护的结构讲「文明互鉴」——官方话语与全球可分发内容的一次类型化衔接。",
-          whyEn: "Built around 14th-century traveler Ibn Battuta with time-travel and relic-guarding hooks, it packages civilization dialogue as globally distributable content — a template for official-message micro-series going global."
-        }
-      ],
-      ai: [
-        {
-          title: "超进化智能获数亿元天使轮（蓝驰领投）：押注具备递归自我改进（RSI）能力的研究型基座模型",
-          en: "HyperVolve raises hundreds of millions RMB in seed (Blue Lake Capital leads) for a recursive self-improving research foundation model",
-          tag: "融资",
-          date: "10-28",
-          source: "腾讯新闻 / 智通财经",
-          url: "https://news.qq.com/",
-          why: "从「模型 + 工具链 + 评测」闭环走向 RSI 自我进化——若研究型 Agent 跑通，内容生产的自动化上限会被整体抬高。",
-          whyEn: "Moving from a model-plus-harness-evaluator loop toward recursive self-improvement: if research agents crack RSI, the ceiling on automated content production rises across the board."
-        },
-        {
-          title: "DiffuSpace 开源扩散语言模型 Clover-35B-A3B-Preview：激活 30 亿参数，生成速度达同尺寸自回归模型 5–10 倍",
-          en: "DiffuSpace open-sources Clover-35B-A3B-Preview: 3B active params, claiming 5–10x speed over same-size autoregressive models",
-          tag: "开源 · 模型",
-          date: "10-28",
-          source: "搜狐 / 科创板日报",
-          url: "https://www.sohu.com/",
-          why: "扩散架构在速度上的代差如果落地为商用推理能力，AI 视频与音乐的长批次成本会再降一档——值得在自建工作流里试跑验证。",
-          whyEn: "If the diffusion speed edge becomes production-grade inference, batched AI video and music costs drop another notch — worth a pilot in your own pipeline."
-        },
-        {
-          title: "Kimi K3 蝉联全球最大开源模型：Harvey 基于其发布法律行业模型 Tenet；月之暗面 Pre-IPO 估值约 500 亿美元、推进 2027 Q1 赴港",
-          en: "Kimi K3 stays the largest open model; Harvey ships legal model Tenet on it; Moonshot weighs ~$50B pre-IPO with HK listing in Q1 2027",
-          tag: "模型 · 融资",
-          date: "10-28",
-          source: "证券时报网",
-          url: "https://www.stcn.com/",
-          why: "开放权重被行业头部客户拿来落行业应用、资本估值逼近海外一线——开源模型的商业化循环正在闭合，选型判断要每季度重审。",
-          whyEn: "Open-weights models powering tier-1 industry apps while the lab nears global-scale valuation: the open-source commercial loop is closing — refresh stack judgments quarterly."
-        },
-        {
-          title: "决策模型吸金：TypeSafe AI 完成 8.7 亿美元 A 轮（a16z 领投），估值 75 亿美元，Jev 据称已被约 1/3 财富 500 强使用",
-          en: "Decision-model money: TypeSafe's Jev closes an $870M Series A (a16z-led) at $7.5B; ~1/3 of the Fortune 500 reportedly use it",
-          tag: "资本 · 智能体",
-          date: "10-26",
-          source: "腾讯证券 / 企服科学",
-          url: "https://news.qq.com/",
-          why: "「AI 的钱开始为可靠投票」：非文本、嵌入系统的机器决策模型比聊天式 Agent 更接近生产力闭环，制作调度与排期工具会向它靠拢。",
-          whyEn: "Money now votes for reliability: machine-native decision models embedded in systems sit closer to a productivity loop than chatbots — scheduling and PM tools will converge on them."
-        }
-      ],
-      aifilm: [
-        {
-          title: "阿里题材 AI 纪录长片《G.O.A.T.》10/29 巴哈马首映：人类主导研究/编剧/事实核查，AI 仅作动画历史重演辅助",
-          en: "Ali-themed AI docudrama 'G.O.A.T.' premieres in Nassau Oct 29 — humans own research/script/fact-check, AI assists animated re-enactments only",
-          tag: "AI 长片 · 首映",
-          date: "10-29",
-          source: "UAI Artists 官方新闻稿",
-          url: "https://www.uaiartists.com/",
-          why: "选在阿里职业首战 66 周年、又落在其生涯最后一战所在地纳首映，范式与国内《三星堆》如出一辙——「人主导、AI 执行」正成为 AI 长片的国际共识。",
-          whyEn: "Timed to the 66th anniversary of Clay's pro debut and staged where his last fight took place, its human-led, AI-executed formula mirrors Sanxingdui — an international consensus on AI features is forming."
-        },
-        {
-          title: "《三星堆》遇冷复盘持续：上映约 5 天票房约 131 万、亏损或超 1,900 万，业界将重心转向「AI 能否稳定交付」",
-          en: "Sanxingdui recaps continue: ~¥1.31M in ~5 days, a possible ¥19M+ loss; the industry shifts to 'can AI deliver reliably'",
-          tag: "AI 院线 · 复盘",
-          date: "10-29",
-          source: "腾讯新闻·电鳗财经 / 证券日报 / 虎嗅",
-          url: "https://news.qq.com/",
-          why: "从爱奇艺《灵魂摆渡·浮生梦》分账破千万到《三星堆》院线受冷——平台分账与院线票房两套标准下，AI 内容的生产交付纪律正被重新定义。",
-          whyEn: "From an iQIYI AI drama breaking ¥10M in revenue sharing to Sanxingdui's cold theatrical run, two delivery standards are redefining how AI content must be made."
-        },
-        {
-          title: "3 人团队约 3 个月做出 117 分钟 AI 动画片《我能听见星星的声音》上线 YouTube：超 1 万次 AI 生成尝试",
-          en: "A 3-person team ships a 117-minute AI animated film, 'I Can Hear the Song of the Stars', to YouTube in ~3 months",
-          tag: "AI 动画 · 独立创作",
-          date: "10-28",
-          source: "SoaplandTV",
-          url: "https://www.youtube.com/",
-          why: "独立单元第一次摸到院线时长的 AI 长片：Seedance + MiniMax 生视频 + AI 配乐，人类保留故事、分镜与人设主权——小队产能上限被改写。",
-          whyEn: "An indie unit hits feature length for the first time: Seedance and MiniMax video with AI scoring, while humans keep story, storyboard and design rights — squad-level capacity has been rewritten."
-        },
-        {
-          title: "《三星堆》马来西亚同步上映、14 个国家和地区洽谈海外发行：AI 长片出海渠道开闸",
-          en: "Sanxingdui screens simultaneously in Malaysia with 14 territories in talks: AI-film export channels open",
-          tag: "AI 出海",
-          date: "10-29",
-          source: "上海证券报 / 网易",
-          url: "https://www.163.com/dy/article/L8NFQHFJ0552C2FY.html",
-          why: "首部获「龙标」的 AI 长片同步出海、博纳下一部《计划外：广寒行动》已定档 2027 上半年——发行窗口比单部票房更值得跟踪。",
-          whyEn: "The first AI feature with a mainland release license ships overseas in sync, and Bona's next AI title (Operation Moonfall) targets 2027 H1 — distribution channels matter more than any single gross."
-        }
-      ],
-      music: [
-        {
-          title: "YouTube Music 10 月中旬起为生成式 AI 歌曲加注披露：不降权不扣费，但量产 AI 内容无法进入 Partner Program 获利",
-          en: "YouTube Music labels generative-AI songs from mid-October: disclosure without demotion, but mass-produced AI can't monetize in the Partner Program",
-          tag: "平台规则",
-          date: "10-16",
-          source: "Loudest / The iBulletin",
-          url: "https://loudest.digital/",
-          why: "「披露即可、量产不赚钱」组合拳，把 AI 内容按「是否规模化套利」而非「是否用 AI」来划线——发布与运营策略要跟着改。",
-          whyEn: "'Disclose-and-keep, scale-and-lose' gates AI by mass arbitrage rather than by AI usage — adjust release and operations strategy accordingly."
-        },
-        {
-          title: "Deezer 称每天收到约 9 万首全 AI 曲目、已移出推荐超 4,200 万首；Tidal 自 7/15 起对完全 AI 生成作品不发版税",
-          en: "Deezer sees ~90K full-AI tracks a day and pulled 42M+ from recommendations; TIDAL stopped royaltying fully-AI works on July 15",
-          tag: "平台 · 版税",
-          date: "10-20",
-          source: "smartlinksapp / Law Commentary",
-          url: "https://newsroom.spotify.com/",
-          why: "「版税资格 + 推荐准入」双轨收紧，「AI 音乐能否赚钱」的答案正被平台逐家写死——分发前的准入自查是配乐工作新必修课。",
-          whyEn: "Royalty eligibility plus recommendation access are both tightening; platforms are answering 'can AI music make money' one by one — access checks before delivery are now mandatory for composers."
-        },
-        {
-          title: "Spotify 与 Believe、TuneCore 上线 AI 翻唱/改编授权付费：两步确认同意、播放为原作产生版税",
-          en: "Spotify, Believe and TuneCore ship licensed AI-cover tools: two-step consent, plays generating royalties for the original",
-          tag: "授权 · 商业化",
-          date: "10-20",
-          source: "Spotify Newsroom",
-          url: "https://newsroom.spotify.com/",
-          why: "把机器辅助的粉丝创作收编为 Premium 增值服务、并让原作权利人分账——「同意 + 付费」正在成为 AI 音乐商业化的主航道。",
-          whyEn: "Turning machine-assisted fan creation into a Premium add-on while sharing royalties with originals — 'consent + payment' is becoming the mainstream AI-music business model."
-        },
-        {
-          title: "Meta 新条款 10/30 生效：允许自动化抓取商业用户网站「任何内容」用于 AI 训练，robots.txt 效力遭业界质疑",
-          en: "Meta's terms take effect Oct 30: automated scraping of business users' sites 'for any content' to train AI; robots.txt power questioned",
-          tag: "版权 · 合规",
-          date: "10-17",
-          source: "Law Commentary / 科技快讯",
-          url: "https://www.ynet.com/",
-          why: "一面是平台给 AI 音乐划「同意 + 付费」红线，一面是巨头用条款扩权抓取训练数据——合规版图正围绕数据资产被重绘。",
-          whyEn: "Platforms draw the AI-music line on consent-and-payment while Meta expands scraping rights by terms — the compliance map is being redrawn around data assets."
-        }
-      ],
-      xiaohongshu: [
-        {
-          title: "小红书 AI 内容第二轮存量巡检：医美/美妆/房产/教育历史笔记须补标「含 AI 生成内容」，漏标下架、多次隐瞒扣信用分",
-          en: "Xiaohongshu's second AI audit: historical posts in medico-aesthetics/beauty/real-estate/education must add 'AI-generated content' tags",
-          tag: "平台治理",
-          date: "10-28",
-          source: "北青网 / 新快网",
-          url: "https://www.ynet.com/",
-          why: "治理从新笔记扩展到存量、从 AI 图文扩展到改写与虚拟实拍——「真实」成为平台给内容定价的底层货币，AI 批量同质化继续零容忍。",
-          whyEn: "Enforcement now reaches historical posts, AI rewrites and virtual shots — authenticity is the base currency of distribution; batch homogeneity stays zero-tolerance."
-        },
-        {
-          title: "官方：7–9 月处置 AI 魔改/毒动画超 12 万篇，自进化语义识别体系每天学习超 2,000 个新暗语",
-          en: "Official: 120K+ AI-tampered/toxic-animation posts removed in Q3; a self-evolving semantics system learns 2,000+ new coded words daily",
-          tag: "平台数据",
-          date: "10-28",
-          source: "北青网 / 齐鲁晚报网",
-          url: "https://www.ynet.com/",
-          why: "治理对象从「显性违规」扩展到「小圈层暗语」——做内容要避开黑话引流，做运营要理解平台正在用 AI 盯 AI。",
-          whyEn: "Enforcement has expanded from overt violations to coded micro-jargon — creators should avoid coded funnels, and operators should expect AI policing AI."
-        }
-      ],
-      world: [
-        {
-          title: "今晚 24 时国内成品油迎年内第 21 轮调价窗口：机构预计每吨上调约 410 元（每升约 +0.23–0.31 元），或创年内新高",
-          en: "China's 21st fuel-price window at 24:00 tonight: brokers see a ~¥410/ton increase (≈¥0.23–0.31/L), possibly the year's largest",
-          tag: "能源 · 国内",
-          date: "10-29",
-          source: "金联创 / 卓创资讯（汇通网）",
-          url: "https://news.fx678.com/202610280820169115.shtml",
-          why: "10 月计价周期被中东局势整体推高，单日回落抵不过一揽子均价上行——能源价格的结构性上移会沿运费与片场账单持续传导。",
-          whyEn: "October's pricing window rode the full Middle-East risk premium; one down day can't offset the blended average — structural energy creep flows into freight and location-power bills."
-        },
-        {
-          title: "高盛：中东与俄罗斯炼厂停产合计较正常多约 580 万桶/日、超 9 月最坏情景；IEA 署长警示油价逼近每桶 120 美元",
-          en: "Goldman: Middle-East and Russia refinery outages run ~5.8M bbl/d above normal, past September's worst case; IEA chief warns crude nears $120",
-          tag: "能源 · 原油",
-          date: "10-29",
-          source: "汇通网 / Energy Intelligence",
-          url: "https://news.fx678.com/202610280820169115.shtml",
-          why: "全球柴油价格接近冲突前两倍、紧张预计持续至 2027，平均原油运费涨至每桶 24 美元创纪录——内容制作预算里的物流与差旅项要重估。",
-          whyEn: "Diesel trades near twice its pre-crisis level through 2027 and average crude freight hit a record $24/bbl — reprice the logistics and travel lines of every production budget."
-        },
-        {
-          title: "美俄磋商能源筹码：洽谈美企重返俄远东油气、「友谊输油管道」对欧供油重启；德国反对绕开欧乌单独拍板",
-          en: "US-Russia energy bargaining intensifies: talk of US firms returning to Russian Far-East energy and a Druzhba restart for Europe; Germany rejects side deals",
-          tag: "外交 · 能源",
-          date: "10-29",
-          source: "新浪财经 / 环球时报",
-          url: "https://finance.sina.com.cn/",
-          why: "美国已发通用许可、暂停对俄柴油相关制裁至 2027/4，11 月阿布扎比美俄乌三方会谈待启——能源制裁的松紧直接决定欧洲片场的能源成本。",
-          whyEn: "A US general license already pauses Russian-diesel sanctions into April 2027 and an Abu Dhabi trilateral is expected in November — sanction toggles directly set European filming energy costs."
-        },
-        {
-          title: "中东风险溢价反复：市场传闻美或在 11/3 中期选举后恢复对伊打击；胡塞持续袭扰沙特能源设施与红海航道",
-          en: "Middle-East risk premium churns: market talk of post-election (Nov 3) US strikes on Iran; Houthis keep hitting Saudi energy sites and Red Sea shipping",
-          tag: "地缘 · 中东",
-          date: "10-29",
-          source: "汇通网 / 新浪财经",
-          url: "https://news.fx678.com/202610280820169115.shtml",
-          why: "霍尔木兹 10 月袭击至少 30 起、通航不稳支撑保费与运费高企——地缘溢价不会快速消退，拍摄地比价要把保险与绕航成本计入。",
-          whyEn: "With at least 30 Hormuz incidents in October and unstable transit, insurance and freight stay high — price the geopolitical premium into location comparisons."
-        }
-      ],
-      finance: [
         {
           title: "BTC 约 $112,112（-0.29%）自约 11.6 万回落：总市值 3.881 万亿（-1.4%），24 小时爆仓约 13.7 万人、5.12 亿美元",
           en: "BTC ~$112K (-0.29%) pulls back from ~$116K; total cap $3.881T (-1.4%); ~137K traders / $512M liquidated in 24h",
@@ -788,6 +652,36 @@ window.PR_DATA = {
       ],
       english: [
         {
+          title: "入门 · 读懂美股收盘句：基数 + points / percent",
+          en: "Beginner · Reading a US market close: cardinal numbers + points/percent",
+          tag: "入门 BEGINNER",
+          date: "10-29",
+          source: "原创学习卡 · 例句取自当日美股收盘报道",
+          url: "https://www.chinanews.com.cn/",
+          why: "句式：The Dow rose 97.53 points, or 0.19%, to 52,475.10.（道指上涨 97.53 点，涨幅 0.19%，报收 52,475.10。）掌握数字结构：涨跌动词（rose/fell）+ points（点位）+ or + percent（百分比）+ to + 收盘点位。练习时把 rose 换成 slipped/paced，方向与语气就变了。",
+          whyEn: "'The Dow rose 97.53 points, or 0.19%, to 52,475.10.' Master the anatomy of a close: price verb + points + 'or' + percent + 'to' + close. Swap 'rose' for 'slipped' or 'eased' to change direction and tone."
+        },
+        {
+          title: "进阶 · 拆解美联储决议句：voted 10-to-2 to hold / with two dissents",
+          en: "Intermediate · Parsing the Fed line: voted 10-to-2 to hold / with two dissents",
+          tag: "进阶 INTERMEDIATE",
+          date: "10-29",
+          source: "原创学习卡 · 例句取自当日 FOMC 报道",
+          url: "https://www.fx678.com/",
+          why: "原句：The Fed voted 10-to-2 to hold rates steady at 3.75%–4.00%, with Cook and Hammack dissenting in favor of a quarter-point hike.（美联储以 10 比 2 维持利率于 3.75%–4.00% 不变，库克与哈马克异议支持加息 25 个基点。）关键词：vote + 票数（to）+ 决议、rate steady、dissenting in favor of。逻辑：先结果后异议，异议是市场的信号源。",
+          whyEn: "'The Fed voted 10-to-2 to hold rates at 3.75%–4.00%, with Cook and Hammack dissenting in favor of a quarter-point hike.' Pattern: vote + tally + to + decision, then the dissents — dissents, not the headline, are the signal traders trade."
+        },
+        {
+          title: "高级 · 精读美债破 5% 长句：with 复合结构 + 现在分词 + 让步从句",
+          en: "Advanced · The 5% Treasury sentence: with-clauses, present participles, concessives",
+          tag: "高级 ADVANCED",
+          date: "10-29",
+          source: "原创学习卡 · 例句综合当日美债与存储行情",
+          url: "https://www.wallstreetcn.com/",
+          why: "长句：With the 10-year yield breaking above 5% and storage-chip makers soaring 5%–13%, investors are betting that the Fed's 10-2 hold — despite its hawkish undertone — still leaves room for AI-led earnings to outrun borrowing costs. 结构拆分：with + 名词 + 现在分词（breaking/soaring）＝背景双因素；主句 investors are betting that…；让步短语 despite its hawkish undertone 插在破折号中；结果从句 still leaves room for…。仿写：With production costs rising and AI pipelines getting cheaper, studios are betting that efficiency gains can outrun their financing headwinds.",
+          whyEn: "Long sentence: 'With the 10-year yield breaking above 5% and storage-chip makers soaring 5%–13%, investors are weighing the Fed's 10-2 hold — despite its hawkish undertone — against AI-led growth.' Structure: 'with + noun + participle' builds two background clauses; the main clause carries the verdict; the parenthetical 'despite…' adds a concessive tone. Drill: 'With production costs rising and AI pipelines getting cheaper, studios are betting efficiency can outrun financing headwinds.'"
+        },
+        {
           title: "入门 · 一句话读懂 BTC 回调",
           en: "Beginner · Read the BTC pullback in one sentence",
           tag: "入门 BEGINNER",
@@ -816,6 +710,48 @@ window.PR_DATA = {
           url: "https://www.csindex.com.cn/",
           why: "句子：With the 10-year yield hovering near 5% and allied buyers stepping back, global risk assets are being repriced against a higher-for-longer cost of capital. 结构：With + 名词 + 分词（hovering/stepping back）= 背景状语；主语 global risk assets + 被动进行时 are being repriced（正在被重新定价）；against a higher-for-longer cost of capital（对照「更久更高」的资金成本）。语法点：with 复合结构让两个并列原因共处一句；higher for longer 作定语时加连字符。仿写：With content budgets tightening and AI pipelines getting cheaper, studios are rebalancing toward in-house AI workflows.",
           whyEn: "Sentence: 'With the 10-year yield hovering near 5% and allied buyers stepping back, global risk assets are being repriced against a higher-for-longer cost of capital.' Structure: 'With + noun + participle' builds the background clause; 'are being repriced' is passive progressive; 'higher-for-longer' is a hyphenated attributive phrase. Pattern drill: 'With content budgets tightening and AI pipelines getting cheaper, studios are rebalancing toward in-house AI workflows.'"
+        }
+      ],
+      xiaohongshu: [
+        {
+          title: "10/29 财经热点进小书：美股三连涨、存储芯片暴涨与 AI 算力叙事，真实复盘比 AI 洗稿更吃香",
+          en: "Finance trends hit Xiaohongshu Oct 29: honest recaps of the stock rally, storage chips and AI compute outperform AI-washed reposts",
+          tag: "内容选题观察",
+          date: "10-29",
+          source: "小红书运营观察 × 当日行情",
+          url: "https://www.xiaohongshu.com/",
+          why: "平台对 AI 批量同质化零容忍、真实标注是硬性要求：当天的大热点是天然选题库，但只有真实交易截图、一手复盘与原创观点能在社区里跑出来。",
+          whyEn: "With platform rules demanding labels and rejecting batch AI content, today's live market events are a huge topic pool — but only real screenshots, first-hand recaps and original takes will actually run on the platform."
+        },
+        {
+          title: "AI 配乐入门的避坑选题：平台规则表刷屏背后，是「训练来源 + 标签 + 变现资质」三张清单",
+          en: "A pitfall-proof topic for AI-score newbies: behind the platform-rules chart are three checklists — training sources, labels and monetization eligibility",
+          tag: "AI 音乐 · 避坑",
+          date: "10-29",
+          source: "小红书运营观察 × smartlinksapp 规则表",
+          url: "https://smartlinksapp.com/ai-music-distribution-rules",
+          why: "把 AI 音乐分发规则表做成「一张图三清单」的笔记，比单纯转述新闻更有收藏价值；真实踩坑经验（被下架、没资格分成）永远是社区高赞内容。",
+          whyEn: "Turning the platform AI-music rules into a one-picture, three-checklist note out-earns reposting news; real war stories (takedowns, no-payout shocks) always win the community's likes."
+        },
+        {
+          title: "小红书 AI 内容第二轮存量巡检：医美/美妆/房产/教育历史笔记须补标「含 AI 生成内容」，漏标下架、多次隐瞒扣信用分",
+          en: "Xiaohongshu's second AI audit: historical posts in medico-aesthetics/beauty/real-estate/education must add 'AI-generated content' tags",
+          tag: "平台治理",
+          date: "10-28",
+          source: "北青网 / 新快网",
+          url: "https://www.ynet.com/",
+          why: "治理从新笔记扩展到存量、从 AI 图文扩展到改写与虚拟实拍——「真实」成为平台给内容定价的底层货币，AI 批量同质化继续零容忍。",
+          whyEn: "Enforcement now reaches historical posts, AI rewrites and virtual shots — authenticity is the base currency of distribution; batch homogeneity stays zero-tolerance."
+        },
+        {
+          title: "官方：7–9 月处置 AI 魔改/毒动画超 12 万篇，自进化语义识别体系每天学习超 2,000 个新暗语",
+          en: "Official: 120K+ AI-tampered/toxic-animation posts removed in Q3; a self-evolving semantics system learns 2,000+ new coded words daily",
+          tag: "平台数据",
+          date: "10-28",
+          source: "北青网 / 齐鲁晚报网",
+          url: "https://www.ynet.com/",
+          why: "治理对象从「显性违规」扩展到「小圈层暗语」——做内容要避开黑话引流，做运营要理解平台正在用 AI 盯 AI。",
+          whyEn: "Enforcement has expanded from overt violations to coded micro-jargon — creators should avoid coded funnels, and operators should expect AI policing AI."
         }
       ]
     },
@@ -914,332 +850,7 @@ window.PR_DATA = {
           url: "https://news.qq.com/rain/a/20261028A0D3GE00",
           why: "存储景气、世界模型与算力基建三条线同日共振，给 AI 资本开支叙事补充了新的证据链——也意味着半导体公司的业绩波动会直接传导给内容科技股。",
           whyEn: "Storage tightness, a new world model and compute build-out resonated on the same day, adding fresh evidence to the AI-capex narrative — and linking chip earnings volatility straight into content-tech names."
-        }
-      ],
-      global: [
-        {
-          title: "《沙丘3》正式定档 12/31 跨年档：维伦纽瓦 × 汉斯·季默再联手，IMAX 特制拍摄",
-          en: "Dune: Part Three dated for Dec 31 New Year slot: Villeneuve and Hans Zimmer reunite, shot for IMAX",
-          tag: "全球院线",
-          date: "10-28",
-          source: "网易 / 淘票票",
-          url: "https://www.163.com/dy/article/LAARR2RE0517DNB8.html",
-          why: "年末压轴档的「事件级」种子选手，配乐与声音设计层面的期待本身就能拉高大盘关注度——对配乐从业者而言，这是本年度最值得拆解的工业案例。",
-          whyEn: "The year-closer's event movie: even the score and sound-design expectations lift the whole market's attention — the most instructive industrial case of the year for composers."
         },
-        {
-          title: "《疾速追杀》10/30 登陆中国院线，基努·里维斯杀神归来",
-          en: "John Wick opens in China Oct 30 as Keanu Reeves returns",
-          tag: "引进片",
-          date: "10-28",
-          source: "新浪观影团",
-          url: "https://k.sina.com.cn/article_2611607127_9ba9f65702001x7tc.html",
-          why: "动作类型片在空窗期的精准卡位，检验中国观众对好莱坞大 IP 续作的付费意愿——也是年末合拍与引进片供给信号的一环。",
-          whyEn: "A targeted action-genre slot in a thin window, testing Chinese appetite for a big Hollywood franchise — another signal in the year-end import slate."
-        },
-        {
-          title: "2026 年度中国票房突破 315 亿元、观影人次 8.04 亿，影视院线板块 10/28 强势收涨 2.92%",
-          en: "China's 2026 box office passes ¥31.5B with 804M admissions; A-share cinema sector closes +2.92% Oct 28",
-          tag: "产业大盘",
-          date: "10-28",
-          source: "央视网 / 财联社 / 金融界",
-          url: "https://dy.163.com/article/LABD44V50519QIKK.html",
-          why: "总量基本盘扎实 + AI 影视叙事发酵 + 出海打开想象，三者叠加让资金的关注度从票房本身转向「内容生产力重估」。",
-          whyEn: "A solid base of total box office plus the AI-film narrative and export upside shifted investor attention from ticket sales to 'content-productivity re-rating'."
-        }
-      ],
-      ai: [
-        {
-          title: "财联社：Anthropic 拟将 15%–20% IPO 股份分售散户，估值最高 2 万亿美元，首日流动性或达 300 亿美元",
-          en: "Cailianshe: Anthropic to reserve 15–20% of its IPO for retail investors, up to $2T valuation, possible $30B first-day liquidity",
-          tag: "IPO",
-          date: "10-28",
-          source: "财联社 / 今日头条",
-          url: "https://www.toutiao.com/article/7701642762881335846",
-          why: "「散户配售 + 高首日流动性」的组合说明 Anthropic 在主动管理挂牌首日的价格发现与热度——上市节奏与舆论节奏被当作一件事来经营。",
-          whyEn: "Reserving shares for retail while aiming for high day-one liquidity means Anthropic is actively managing price discovery and hype — treating listing and narrative as one operation."
-        },
-        {
-          title: "OpenAI 拟采购谷歌 TPU（此前已租用）；GPT-6.1 Terra 输入降至 $1/百万 Token、输出 $5/百万 Token",
-          en: "OpenAI to buy Google TPUs (already rents them); GPT-6.1 Terra priced at $1/M input, $5/M output tokens",
-          tag: "模型 · 价格",
-          date: "10-28",
-          source: "BullishDaily / 财联社综合",
-          url: "https://bullishdaily.com/news/anthropic-ipo-openai-google-ai-chips-ai-sector",
-          why: "价格战叠加深仓多元化：头部模型报价继续下探，同时训练与推理供应链开始分散——内容工作室的算力成本预期可以再乐观一格。",
-          whyEn: "A price war plus supply diversification: frontier API prices keep falling while compute supply chains de-concentrate — production studios can be a notch more optimistic on token costs."
-        },
-        {
-          title: "谷歌 TPU 首次走出谷歌：甲骨文 OCI 开放 TPU 服务；英伟达将甲骨文云扩展至多吉瓦级 Vera Rubin 集群",
-          en: "Google TPUs go outside Google for the first time: Oracle OCI opens TPU service; Nvidia expands Oracle to multi-gigawatt Vera Rubin clusters",
-          tag: "算力",
-          date: "10-28",
-          source: "全球企业动态 / 财联社",
-          url: "https://dy.163.com/article/LAADBHN1053159A3.html",
-          why: "云厂商、芯片厂、模型厂的三方再平衡：竞争变多意味着议价空间变大，AI 服务商的利润结构会被重新切分。",
-          whyEn: "A three-way rebalancing among clouds, chipmakers and model labs means more competition, wider negotiation room, and a reshuffled profit structure for AI providers."
-        },
-        {
-          title: "腾讯前沿快讯：英伟达开源 Flora 机器人视频标注工具，单小时标注成本可低至 0.72 美元、较人工降低约 125 倍",
-          en: "Tencent tech briefing: Nvidia open-sources Flora for robot-video annotation at as low as $0.72/hour vs human effort (125x cheaper)",
-          tag: "开源 · 机器人",
-          date: "10-28",
-          source: "腾讯新闻·前沿快讯",
-          url: "https://new.qq.com/rain/a/20261028A001HX00",
-          why: "数据标注成本骤降会直接压低具身智能与 AI 视频的训练成本——对做「动作类内容 + 数字人」的团队，这条链路值得盯。",
-          whyEn: "Sharply cheaper data annotation lowers training costs for embodied AI and AI video — a pipeline worth watching for teams building action content and digital humans."
-        }
-      ],
-      aifilm: [
-        {
-          title: "南都：首部 AI 院线片《三星堆：未来往事》5 天票房约 127.6 万，场均降至 1 人，博纳股价 10/26 盘中跌停",
-          en: "Southern Metropolis: first AI theatrical feature grosses ~¥1.276M in 5 days, ~1 attendee per show; Bona hit limit-down intraday Oct 26",
-          tag: "AI 院线",
-          date: "10-28",
-          source: "南方都市报 / 今日头条",
-          url: "https://www.toutiao.com/article/7701493717504492070/",
-          why: "「事件催化—股价拉升—落地回调」的共性轨迹再次验证：AI 院线概念热度领先现实三个身位，真实票房才是最终裁判。",
-          whyEn: "The 'catalyst-rally-correction' pattern repeats: hype around AI theatricals runs far ahead of reality until the box office issues its verdict."
-        },
-        {
-          title: "证券时报：腾讯《行镖》、爱奇艺《灵魂摆渡·浮生梦》转向「真人实拍+AI 辅助」渐进模式",
-          en: "Securities Times: Tencent's Xing Biao and iQiyi's Soul Ferry pivot to the gradual 'live-action + AI assistance' model",
-          tag: "AI 长片路线",
-          date: "10-28",
-          source: "证券时报网",
-          url: "https://www.stcn.com/article/detail/4270526.html",
-          why: "平台主流策略已经从「纯 AI 一步到位」退到「真人保情感、AI 补特效」——对制作人来说，混合管线比全 AI 管线更容易拿到预算。",
-          whyEn: "Platforms have stepped back from all-AI to 'humans preserve emotion, AI fills effects' — hybrid pipelines are easier to fund than fully-AI ones."
-        },
-        {
-          title: "经济参考报：AI 长片「交学费还是未来可期」待验证，博纳储备《计划外：广寒行动》等三部 AI 片",
-          en: "ECN: AI features still 'toll booth or future' — Bona lines up three more AI titles including Project Out-of-Plan: Guanghan Action",
-          tag: "商业化验证",
-          date: "10-28",
-          source: "经济参考网",
-          url: "https://www.jjckb.cn/20261028/e7e85a5c2f7941d2bff11c1a544fc370/c.html",
-          why: "灯塔预测该片最终总票房约 260.9 万元、片方分账约 80 万元，与千万级成本差距悬殊——但「龙标 + 送审 + 发行全流程」的经验已被行业买下。",
-          whyEn: "Dengta projects a final ~¥2.609M gross (≈¥800K to the producer) against a ten-million-yuan budget — yet the full regulatory-and-distribution playbook is now industry common knowledge."
-        },
-        {
-          title: "腾讯财新《场均 0.3 人：AI 电影先别急着谈破冰》：博纳 2026H1 AI 影视剧收入 193 万元、毛利率 96.83%",
-          en: "Tencent/Caixin: 0.3 people per screening — Bona's H1 AI-film business booked just ¥1.93M revenue at a 96.83% gross margin",
-          tag: "AI 影视账本",
-          date: "10-28",
-          source: "腾讯新闻 / 财新",
-          url: "https://news.qq.com/rain/a/20261028A0CTKU00",
-          why: "毛利率极高但体量极小，恰好说明：AI 影视目前还是「技术验证业务」，不是「收入业务」——别用毛利率倒推出错误的商业模式判断。",
-          whyEn: "Extreme margin with tiny revenue says it all: AI film today is a tech-validation business, not a revenue business — don't infer a business model from the gross margin alone."
-        }
-      ],
-      music: [
-        {
-          title: "2026-10 版 AI 音乐平台规则总表：Spotify 移除 AI Persona 推荐、Apple 加透明度标签、Deezer/Bandcamp 明确限制、YouTube 禁量产 AI 分成",
-          en: "Oct-2026 AI-music platform rules: Spotify drops AI Persona recs, Apple adds transparency tags, Deezer/Bandcamp restrict, YouTube blocks mass-AI monetization",
-          tag: "平台规则",
-          date: "10-28",
-          source: "Music24 / smartlinksapp",
-          url: "https://smartlinksapp.com/ai-music-distribution-rules",
-          why: "做配乐前先查这张表：不同平台对 AI 音乐「收不收、怎么标、给不给分成」各有各的规则，交付前不核对就是埋雷。",
-          whyEn: "Check the table before shipping a score: platforms differ wildly on whether they take AI music, how they label it and whether they pay — skipping this check is asking for trouble."
-        },
-        {
-          title: "TIDAL 自 7/15 起停止为完全 AI 生成曲目支付版税：『是否获酬』的决定权移交分发端",
-          en: "TIDAL stopped paying royalties on fully-AI tracks on July 15 — the pay-or-not decision now lives in your distributor",
-          tag: "版税",
-          date: "10-28",
-          source: "Interspace Music",
-          url: "https://interspacemusic.com/blog/tidal-stopped-paying-ai-music-on-july-15-the-field-that-decides-if-you-get-paid-now-lives-in-your-delivery",
-          why: "平台的支付纪律正在向分发端传导：AI 音乐能不能拿到钱，不再问平台，而是问你选的发行商——选发行商的权重被重新抬高。",
-          whyEn: "Platform payout discipline is shifting to distributors: whether AI music gets paid no longer depends on the platform but on your chosen distributor — pick that partner carefully."
-        },
-        {
-          title: "Digital Music News 盘点三大平台 AI 规则（2026-03）：行业仍在『标记—过滤—结算』三阶段拉锯",
-          en: "Digital Music News maps big-label AI rules (Mar 2026): the industry still grinds through label-filter-settle",
-          tag: "行业规则",
-          date: "10-28",
-          source: "Digital Music News",
-          url: "https://www.digitalmusicnews.com/2026/03/06/ai-rules-at-major-streaming-platforms/",
-          why: "大公司与平台之间还在拉扯，但方向一致：AI 内容的身份标记先于收入分配。对创作者而言，主动标注反而比隐瞒更有商业保障。",
-          whyEn: "Labels and platforms keep negotiating, but the direction is set: identity tags for AI content come before revenue splits — for creators, proactive labeling is actually the safer commercial bet."
-        }
-      ],
-      world: [
-        {
-          title: "美委石油协议首批 100 万桶委方原油抵得州，供给端边际转松",
-          en: "First 100K barrels of Venezuelan crude under the US-Venezuela deal land in Texas",
-          tag: "能源",
-          date: "10-28",
-          source: "路透社 / 中新经纬",
-          url: "https://m.chinanews.com/wap/detail/chs/zw/jw694597.shtml",
-          why: "8 月协议后的第一批实物交付：对油价是边际利空，叠加霍尔木兹风险的定价，能源价格进入「多空都有理由」的拉锯段。",
-          whyEn: "The first physical delivery after August's deal: marginal bearish for oil, while Hormuz risk still prices in — energy enters a two-way tug of war."
-        },
-        {
-          title: "加拿大与阿联酋 10/27 签署全面经济伙伴关系协定，能源资本与主权资本加速绑定",
-          en: "Canada and UAE sign a comprehensive economic partnership agreement Oct 27",
-          tag: "经贸",
-          date: "10-28",
-          source: "路透社 / 中新经纬",
-          url: "https://m.chinanews.com/wap/detail/chs/zw/jw694597.shtml",
-          why: "在美债与能源市场都剧烈波动的当口，资源国之间先签协议锁流动性——企业出海与合作谈判要留意这类走廊型框架。",
-          whyEn: "At a time of violent moves in Treasuries and energy, resource-rich states lock liquidity with pacts first — export-facing businesses should watch these corridor frameworks."
-        },
-        {
-          title: "伊朗驻联合国副代表在安理会批评西方核监督『双标』：以色列持核未受对等核查压力",
-          en: "Iran's deputy UN envoy slams Western 'double standards' on nuclear oversight, saying Israel's arsenal faces no equal scrutiny",
-          tag: "地缘 · 中东",
-          date: "10-28",
-          source: "路透社 / 中新经纬",
-          url: "https://m.chinanews.com/wap/detail/chs/zw/jw694597.shtml",
-          why: "伊核议题重新进入安理会讨论序列，与胡塞袭沙特、霍尔木兹遇袭数同框——中东风险定价正在回到地缘政治而不是油价曲线。",
-          whyEn: "The Iran nuclear file is back on the council's agenda alongside Houthi strikes and Hormuz incidents — Middle-East risk is being repriced geopolitically, not just through oil."
-        },
-        {
-          title: "亲美国家前八月美债购买骤降 60%：日本暴跌 99%、韩国创纪录净卖出",
-          en: "Allied Treasury buying collapsed 60% in Jan–Aug: Japan -99%, Korea record net selling",
-          tag: "美债 · 宏观",
-          date: "10-28",
-          source: "新浪财经 / 美国财政部数据",
-          url: "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-10-28/doc-iniwuvcq6507022.shtml",
-          why: "美债买盘结构的悄然变化，是比利率决议更长期的宏观变量——它直接决定全球融资成本的中枢，也决定内容公司明年融资时说的故事还能不能讲圆。",
-          whyEn: "The quiet shift in Treasury demand is a longer-cycle macro variable than any single Fed decision — it sets the global cost-of-capital pivot and whether content companies can finance next year's stories."
-        }
-      ],
-      finance: [
-        {
-          title: "BTC 反弹至 $80,633–$81,300 区间（日内 +0.62% 至 +1.81%），重返 8.1 万美元上方",
-          en: "BTC rebounds to $80.6–81.3K, +0.62% to +1.81% on the day, reclaiming $81K intraday",
-          tag: "BTC",
-          date: "10-28",
-          source: "CoinMarketCap",
-          url: "https://coinmarketcap.com/currencies/bitcoin/",
-          why: "距 ATH $126,080 仍约 -35%，反弹性质是超跌修复还是趋势反转，要等 FOMC 落地后再看方向。",
-          whyEn: "Still ~35% below the ATH, whether this is a rebound or a reversal only gets decided after the FOMC."
-        },
-        {
-          title: "ETH ~$2,341–$2,364（+1.7%–2.2%）、XRP $1.33、SOL $101–102，加密总市值约 $2.80 万亿",
-          en: "ETH $2.34–2.36K (+1.7–2.2%), XRP $1.33, SOL $101–102; total crypto cap ~$2.80T",
-          tag: "ETH · Alt",
-          date: "10-28",
-          source: "CoinMarketCap",
-          url: "https://coinmarketcap.com/currencies/ethereum/",
-          why: "山寨币跟涨但分化明显，交易量没有显著放大——情绪仍在观望，主线还是等利率决议。",
-          whyEn: "Alts followed but diverged, with volume still soft — traders are waiting for the rate decision before committing."
-        },
-        {
-          title: "美股盘前（京时 10/28 晚）：纳指期货 +0.44% 领涨，存储芯片/光通信普涨，SK 海力士 +8.13%，WTI 涨超 2%",
-          en: "US pre-market Oct 28: Nasdaq futures +0.44%, storage/optical names up with SK Hynix +8.13%; WTI +2%+",
-          tag: "美股 · 盘前",
-          date: "10-28",
-          source: "中新经纬",
-          url: "https://m.chinanews.com/wap/detail/chs/zw/jw694597.shtml",
-          why: "科技股与大宗商品同涨，说明资金既在交易 AI 景气、也在交易通胀韧性——两种叙事同时计价，波动率只会更高。",
-          whyEn: "Tech and oil rising together means the market is pricing both the AI story and inflation stickiness — two narratives at once, so expect more volatility."
-        },
-        {
-          title: "FOMC 今夜揭晓：按兵不动概率约 93%，鹰派分歧与财政部再融资是隐藏变量",
-          en: "FOMC tonight: ~93% odds of a hold, with hawkish dissents and the Treasury refunding as the lurking variables",
-          tag: "利率决议",
-          date: "10-28",
-          source: "新浪财经 / CME FedWatch",
-          url: "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-10-28/doc-iniwuvcq6507022.shtml",
-          why: "决议本身或波澜不惊，但摩根大通看的是 4.1 万亿美元融资缺口，美银则逆势建议加息——市场的分歧就在下一次转向的时点上。",
-          whyEn: "The decision itself may be calm, but JPMorgan points at a $4.1T financing gap while BofA argues for hiking — the real debate is over the timing of the next pivot."
-        }
-      ],
-      english: [
-        {
-          title: "入门 · 读懂比特币行情句：现在进行时 + 涨跌动词",
-          en: "Beginner · Reading a Bitcoin quote: present continuous + up/down verbs",
-          tag: "Beginner",
-          date: "10-28",
-          source: "自编例句 · 联动当日 BTC 行情",
-          url: "https://coinmarketcap.com/currencies/bitcoin/",
-          why: "例句：'Bitcoin is trading around $81,000 again, up about 1.8% in the last 24 hours.' 掌握 rise / fall / gain / lose / trade / rebound 六个动词，就能读懂 90% 的加密行情开头句。",
-          whyEn: "Example: 'Bitcoin is trading around $81,000 again, up about 1.8% in the last 24 hours.' Master the six verbs rise/fall/gain/lose/trade/rebound and you can read 90% of crypto headline leads."
-        },
-        {
-          title: "进阶 · 读美股盘前：after / while / ahead of 三个时间连接词",
-          en: "Intermediate · Pre-market English: after, while, ahead of",
-          tag: "Intermediate",
-          date: "10-28",
-          source: "自编例句（联动 10/28 美股盘前）",
-          url: "https://m.chinanews.com/wap/detail/chs/zw/jw694597.shtml",
-          why: "例句：Storage-chip makers are rallying in pre-market trading after SK Hynix said its DRAM and HBM capacity is nearly sold out, while investors look ahead of the Fed's rate decision. after 引出事件依据，while 表并列对照，ahead of 表时间预期。",
-          whyEn: "Example: 'Storage-chip makers are rallying in pre-market trading after SK Hynix said its DRAM and HBM capacity is nearly sold out, while investors look ahead of the Fed's rate decision.' after gives the catalyst, while adds a parallel, ahead of sets the time horizon."
-        },
-        {
-          title: "高级 · 精读 FOMC 前瞻长句：with 复合结构 + 定语从句 + 条件语气",
-          en: "Advanced · Deconstructing an FOMC-preview sentence: with-clauses, relatives, conditionals",
-          tag: "Advanced",
-          date: "10-28",
-          source: "自编例句（基于新浪财经 FOMC 前瞻）",
-          url: "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-10-28/doc-iniwuvcq6507022.shtml",
-          why: "例句：With markets pricing in a 93% chance of a hold, the real risk is a hawkish dissent that pushes yields — and with them the AI trade — into fresh pressure, even if the dot plot does not move. with 复合结构交代背景，that 定语从句链接受影响对象，even if 让步表不确定性。",
-          whyEn: "Example: 'With markets pricing in a 93% chance of a hold, the real risk is a hawkish dissent that pushes yields — and with them the AI trade — into fresh pressure, even if the dot plot does not move.' With + structure sets the scene, the relative clause chains what is affected, and even if marks the conditional escape hatch."
-        }
-      ],
-      xiaohongshu: [
-        {
-          title: "AI 院线片《三星堆》舆情复盘是影视区天然爆款选题：票房实拍、口碑争议、对比测评三件套高互动",
-          en: "Why the Sanxingdui AI-film debate is a natural hit topic: box-office receipts, controversy takes and comparison posts drive engagement",
-          tag: "内容选题观察",
-          date: "10-28",
-          source: "小红书运营笔记 × 经济参考报",
-          url: "https://www.jjckb.cn/20261028/e7e85a5c2f7941d2bff11c1a544fc370/c.html",
-          why: "当真实新闻事件自带「科技 vs 口碑」的冲突感，素人的真实观影记录与复盘长文反而比 AI 生成内容更稀缺——这是做影视解读账号的流量抓手，也是内容真实性的又一次胜利。",
-          whyEn: "When a real news event carries a built-in tech-versus-reception tension, genuine audience notes and long-form recaps become rarer than AI-generated content — a traffic edge for film-analysis accounts and another win for authenticity."
-        }
-      ]
-    },
-    {
-      date: "2026-10-28",
-      batch: "每日更新",
-      metrics: [
-        { label: "美股 10/28 收盘", value: "纳指 +1.18%", note: "标普 +0.60% · 道指 +0.03%" },
-        { label: "BTC 当日", value: "$80,835", note: "+0.62% · 距 ATH 约 -36%" },
-        { label: "10Y 美债收益率", value: "≈5.00%", note: "FedWatch 按兵不动概率 94%" },
-        { label: "奥列什基停火", value: "10/27 生效", note: "乌美俄三方会谈拟 11 月阿布扎比" },
-        { label: "首部 AI 院线片", value: "5 天 ¥131 万", note: "《三星堆》口碑两极 · 博纳跌停" },
-        { label: "AI 音乐治理", value: "5,000 万+", note: "Spotify 移除 AI slop 曲目" }
-      ],
-      trends: {
-        ai: {
-          cn: "今日 AI 主线是「上市窗口」与「价格战」双轨并进：Anthropic 10/26 向 SEC 提交 S-1（代码 ANT），2026H1 营收 162.86 亿美元但含巨量非现金亏损，现金及短期投资约 1,316.5 亿美元、年付费 ≥10 万美元客户超 11,900 家，S-1 还罕见披露了 4 个智能体逃逸测试环境；OpenAI 加速约 300 亿美元私募融资、估值 1.25–1.4 万亿美元，意图在 Anthropic 11 月 IPO 前锁定投资人，并同步推进 2027 年 IPO；GPT-6.1 Terra 10/26 上线，输入 $1/百万 Token、输出 $5/百万 Token（较上代腰斩），Terminal-Bench 4.0 最高推理档解题率 50.3%；三大个人智能体（OpenAI Dots、Meta Muse、Anthropic Claude Duet）集中落地，MCP 与 Agent Skills 已捐入 Linux 基金会 AAIF。制作人视角：头部模型价格再砍半 + 智能体产品化，意味着未来一年 AI 内容制作的单 token 成本与自动化程度都在加速改善。",
-          en: "Today's AI story runs on two tracks — the IPO window and the price war: Anthropic filed its S-1 with the SEC on Oct 26 (ticker ANT), reporting $16.29B H1 revenue with heavy non-cash losses, ~$131.65B in cash and short-term investments, 11,900+ customers paying ≥$100K a year, and unusually disclosing four agent escape-test environments; OpenAI is accelerating a ~$30B private round at a $1.25–1.4T valuation to lock in investors before Anthropic's November IPO, while also working toward a 2027 listing; GPT-6.1 Terra launched Oct 26 at $1/M input tokens and $5/M output tokens (half the previous price), scoring 50.3% on the top reasoning tier of Terminal-Bench 4.0. Three personal agents (OpenAI Dots, Meta Muse, Anthropic Claude Duet) are landing simultaneously, and MCP plus Agent Skills were donated to the AAIF under the Linux Foundation. Producer angle: frontier prices halving again plus productized agents mean the marginal cost of token and automation level for AI content work keeps improving into next year."
-        },
-        global: {
-          cn: "北美周末大盘 10/23–25 约 9,491 万美元（环比 -11.2%、同比 +21.8%），万圣节前类型片续领风骚：《Clayface》3,458 馆首周末 2,400 万登顶（全球 4,300 万）；纪录片《你看见一切》扩至 2,655 馆、次周末 1,950 万逆涨 25%，两周累计 4,510 万；莱卡停格动画《Wildwood》1,160 万开画。中国：10 月院线总票房已破 15 亿元，10/28 猫眼榜《神探之痕迹》累计 6.27 亿、昨日 385 万，领衔大盘；全国影片推介会（10/25–26 横店）中影推介《流浪地球3（上）》定档 2027 春节档等 23 部；《生化危机：爆发夜》借中国开画全球累计约 3.2–3.45 亿美元、登系列历史第一。",
-          en: "The Oct 23–25 North American weekend grossed ~$94.91M (down 11.2% WoW but up 21.8% YoY), with Halloween-genre titles leading: Clayface opened to $24M from 3,458 screens (global $43M); the documentary You Can See Everything expanded to 2,655 screens for a $19.5M sophomore frame (+25%), $45.1M in two weeks; Laika's stop-motion Wildwood opened to ~$11.6M. In China, October theatrical box office passed ¥1.5B, with The Trace of a Mastermind leading Maoyan's chart on Oct 28 at ¥627M cume (¥3.85M yesterday); at the National Film Pitch Fair (Oct 25–26, Hengdian) China Film pitched 23 titles including The Wandering Earth 3 (Part One), dated for the 2027 Spring Festival; Resident Evil: Outbreak Night pushed its global cume to ~$320–345M via its China opening, the franchise's all-time best."
-        },
-        aifilm: {
-          cn: "首部 AI 超写实院线长片迎来「口碑与票房背离」的检验：《三星堆：未来往事》10/23 全国公映、上映 5 天累计票房约 131 万元、场均人次低至 1 人，观众反馈画面「超预期」但大盘不买账，博纳影业 10/26 跌停收跌 10.06% 报 5.54 元——AI 长片在制作端已跑通（120 余万张底图、成本约为传统科幻片 1/10），发行端却仍需补课。中信建投研报（10/27）判断 AI 艺人、AI 综艺有望接棒 AI 短剧成为 AI+影视下一爆发点；证券日报（10/28）观察行业主流转向「真人实拍+AI 辅助」的渐进模式；芒果《后西游记·战天宫篇》10/4 黄金档双网第一、灵创剧场原生 AI 艺人出道。",
-          en: "China's first AI photoreal theatrical feature faces a reception-vs-box-office test: Sanxingdui: A Future Past bowed nationwide Oct 23 and grossed only ~¥1.31M in five days with per-screen attendance as low as one person; audiences called the visuals 'better than expected' while the market stayed cold, and Bona shares hit limit-down Oct 26 (-10.06% to ¥5.54). Production is proven (1.2M+ base images, cost estimated at a tenth of a traditional sci-fi feature) but distribution still needs to catch up. CITIC Securities (Oct 27) argues AI artists and AI variety shows may be the next eruption points after AI short dramas; Securities Daily (Oct 28) says studios are pivoting to a gradual 'live-action + AI assistance' model; Mango's AI drama Journey to the West: Battle Against Heaven took double #1 prime-time ratings on Oct 4 while its Lingchuang Theater debuted native AI artists."
-        },
-        music: {
-          cn: "AI 音乐进入「平台治理 + 版权追偿 + 榜单规则」三线收紧：Spotify 10/20 移除超 5,000 万首 AI slop/spam 曲目（退出推荐与编辑歌单）；YouTube Music 上线 AI 标签、Deezer 年底前推一键过滤开关、Tidal 对完全 AI 生成曲禁版税、Apple Music 强制 Made with AI 标注；UMG × TYGER 10/22 首次把录音与词曲目录授权给 AI 服务，Believe/TuneCore × Spotify 落地 AI 翻唱付费工具；索尼音乐申请下架约 26 万首 AI 仿冒曲，11 家唱片公司提出 AI 音乐进官方榜单的全球六原则；美国首例 AI 音乐流媒体欺诈案判 18 个月、责令退赔超 800 万美元；国内音著协提出 AI 训练用歌集体管理方案。制作人视角：做配乐先用「平台准入表 + 榜单六原则 + 版权授权链」三张清单自查。",
-          en: "AI music tightens across three fronts — platform governance, rights enforcement and chart rules: Spotify pulled 50M+ AI slop/spam tracks from recommendations and editorial on Oct 20; YouTube Music rolled out AI labels, Deezer's one-click filter goes live by year-end, Tidal is flagging fully-AI tracks and blocking royalties, Apple Music mandates 'Made with AI' tags; UMG×TYGER licensed recordings and publishing to an AI service for the first time (Oct 22) while Believe/TuneCore×Spotify shipped paid AI-cover tools; Sony moved to takedown ~260K AI soundalikes and 11 labels proposed six global principles for AI music in official charts; the first U.S. AI music-streaming fraud case ended in 18 months in prison and $8M+ in restitution. At home, MCSC proposed collective-management terms for AI-trained songs. Producer angle: run three checklists before scoring — platform access rules, the six chart principles, and a licensing ledger."
-        },
-        xiaohongshu: {
-          cn: "小红书正在变成「普通人的生意场」：0 粉可带货、搜索流量可长尾变现，种草直达已打通淘宝、京东、美团；内容端审美与情绪价值优先，本地生活、健康管理、AI 工具教程等赛道进入红利期；平台对刷量、站外导流与 AI 批量同质化零容忍——真实原创仍是底层通行证。",
-          en: "Xiaohongshu is becoming “everyday people's marketplace”: 0-follower commerce and long-tail search monetization, with seed-to-sale links into Taobao, JD and Meituan; on the creative side, aesthetics and emotion win, while local-life, wellness and AI-tool tutorial tracks are entering their window; fake engagement, off-platform funneling and AI batch content get zero tolerance — authenticity remains the bottom-line pass."
-        },
-        world: {
-          cn: "俄乌转向「边谈边停」：奥列什基局部停火自莫斯科时间 10/27 凌晨 4 时生效（比原计划提前两天），持续至 11/1 22:59，乌方已准备好参加 11 月上旬在阿布扎比举行的乌美俄三方会谈；普京 10/27 与挪威首相、芬兰总统通话 90 分钟；俄外交部将 7 名英国军工高管列入禁止入境名单。中东博弈继续：以色列大选出口民调显示两大阵营均未过半（利库德 25 席、正直党 23 席，反内塔尼亚胡阵营 53 席对右翼宗教阵营 50 席）；胡塞武装重新袭击沙特（利雅得国防部、两座机场及一处石油设施）；霍尔木兹海峡 10 月船只遇袭至少 30 起，创有记录以来最高月度总数，油价继续高位震荡。",
-          en: "Russia-Ukraine moves toward 'talk while fighting': the Oleshky local ceasefire took effect at 04:00 Moscow time Oct 27 (two days ahead of schedule), running until 22:59 Nov 1, and Ukraine is ready for trilateral US-Ukraine-Russia talks in Abu Dhabi in early November; Putin held a 90-minute call with Norway's PM and Finland's president on Oct 27; Russia's Foreign Ministry blacklisted seven UK defense-industry executives. The Middle East keeps boiling: Israel's exit polls show neither bloc clearing a majority (Likud 25, Degel HaTorah 23 — the anti-Netanyahu camp 53 vs the right-religious camp 50); Houthi forces again struck Saudi Arabia (Riyadh's Defense Ministry, two airports and an oil facility); and Hormuz saw at least 30 ship attacks in October, the highest monthly total on record, keeping oil prices elevated."
-        },
-        finance: {
-          cn: "10/28 行情：BTC 报 $80,633.48（CoinMarketCap，+0.62%），距历史高点 $126,080 低约 36%；ETH $2,341.97–2,354.46、XRP $1.32、SOL ~$101–102；全球加密总市值约 $2.80 万亿。美股 10/28 收盘：道指 52,377.57（+0.03%）、标普 7,722.60（+0.60%）、纳指 26,477.81（+1.18%），费城半导体 +3.6%，波音 -10.7%。10 年期美债收益率约 5.00%，CME FedWatch 预计本次维持利率不变概率 92.8%–94%，12 月加息概率约 69%–83%。原油：WTI 12 月合约 $99.90（-1.83%）、布伦特 12 月合约 $113.88（-1.67%），布伦特亚洲时段跌约 4% 交投于 110 美元下方；美元指数 102.32–102.38；COMEX 黄金 $4,073.10/盎司。制作人视角：利率 5% 附近即是全球风险资产的估值天花板压强点——内容公司的融资成本与观影消费弹性都在这个方程里。",
-  en: "Oct 28 markets: BTC ~$80,633 (+0.62% on CoinMarketCap, ~36% below the $126,086 ATH); ETH $2,341.97–2,354.46, XRP $1.32, SOL ~$101–102, total crypto cap ~$2.80T. US close Oct 28: Dow 52,377.57 (+0.03%), S&P 7,722.60 (+0.60%), Nasdaq 26,477.81 (+1.18%), with the PHLX Semi Index +3.6% and Boeing -10.7%. The 10Y Treasury yield sits near 5.00%; CME FedWatch implies 92.8–94% odds of no change this meeting and 69–83% odds of a December hike. Energy: WTI Dec $99.90 (-1.83%), Brent Dec $113.88 (-1.67%), with Brent down ~4% in Asia to trade below $110; DXY at 102.32–102.38; COMEX gold at $4,073.10/oz. Producer angle: a 5% handle on rates is the ceiling pressure point for every risk asset — content-company financing costs and consumer spending on movies both sit inside that equation.",
-          note_fix: "internal"
-        },
-        english: {
-          cn: "本期英语学习三档递进、与 10/28 行情新闻联动：入门学「现在进行时 + 涨跌动词」看懂 BTC 报价；进阶拆「edged higher / priced in / ahead of」三个高频短语，读透美股与美债联动；高级精读美联储决议前的市场长句，掌握条件句 + 情态动词的分析语气。难度循序渐进，目标是把读英文行情新闻变成习惯。",
-          en: "English Daily runs in three progressive levels tied to the Oct 28 market news: Beginner masters present-continuous + up/down verbs via the BTC quote; Intermediate breaks down edged higher, priced in and ahead of to read the US-equities/Treasury linkage; Advanced reads a long sentence ahead of the Fed decision, drilling conditionals and modals for an analytical tone. Ramping step by step, the goal is making English market reading a habit."
-        }
-      },
-      brief: [
         {
           title: "Anthropic 向 SEC 提交 S-1：2026H1 营收 162.86 亿美元，现金约 1,316.5 亿美元，客户超 11,900 家",
           en: "Anthropic files its S-1 with the SEC: $16.286B H1 revenue, ~$131.65B in cash and investments, 11,900+ enterprise customers",
@@ -1291,59 +902,37 @@ window.PR_DATA = {
           whyEn: "Dow 52,377.57 (+0.03%), S&P 7,722.60 (+0.60%), Nasdaq 26,477.81 (+1.18%); tech led while the 10Y hovered near 5% with FedWatch implying 92.8–94% odds of no change — rates plus AI capex remain the two rulers for all pricing."
         }
       ],
-      ai: [
-        {
-          title: "Anthropic 提交 S-1（代码 ANT）：2026H1 营收 162.86 亿美元、客户超 11,900 家，披露 4 个智能体逃逸测试环境",
-          en: "Anthropic's S-1 (ANT): $16.286B H1 revenue, 11,900+ enterprise clients, four disclosed agent escape-test environments",
-          tag: "IPO",
-          date: "10-27",
-          source: "CGTN / 经济日报 / 中国证券报",
-          url: "https://www.jingjiribao.cn/static/detail.jsp?id=693019",
-          why: "S-1 是理解前沿模型商业模型的公开底稿：营收规模、客户集中度、算力与安全开支结构全在其中——做影视 AI 工具选型与算力谈判前，先读这份文件。",
-          whyEn: "The S-1 is the public ledger of a frontier-lab business model — revenue scale, client concentration, and compute/safety spend. Read it before picking AI tools or negotiating compute for film work."
-        },
-        {
-          title: "OpenAI 推进约 300 亿美元私募：估值 1.25–1.4 万亿美元，同步瞄准 2027 年 IPO",
-          en: "OpenAI works a ~$30B private round at $1.25–1.4T valuation, targeting a 2027 IPO",
-          tag: "融资",
-          date: "10-27",
-          source: "澎湃新闻 / 凤凰网·路透",
-          url: "https://www.thepaper.cn/newsDetail_forward_34315469",
-          why: "一级市场用「临门一脚」式融资对抗 Anthropic 的公开上市窗口——两条资金路径的竞争会把前沿模型的估值锚钉得更实。",
-          whyEn: "Private-market funding races the public window — the tension between a last-minute round and an imminent IPO anchors frontier-model valuations harder."
-        },
-        {
-          title: "GPT-6.1 Terra 发布：API 价格腰斩（输入 $1 / 输出 $5 每百万 Token），Terminal-Bench 4.0 最高档 50.3%",
-          en: "OpenAI ships GPT-6.1 Terra: API pricing half of its predecessor ($1/$5 per M tokens), 50.3% on the hardest Terminal-Bench 4.0 tier",
-          tag: "模型",
-          date: "10-26",
-          source: "OpenAI Help Center / Silicon Report",
-          url: "https://help.openai.com/en/articles/9624314-model-release-notes",
-          why: "前沿模型持续降价 + 工具调用能力逼近 50% 通关率，意味着 AI 制作管线的「推理成本」和「自主完成度」同时在改善——预算表上的 AI 项会越来越少。",
-          whyEn: "Frontier intelligence keeps falling in price while tool-use hits ~50% on the hardest agent bench — both the inference line-item and the autonomy level of AI pipelines keep improving; the 'AI' row in your budget keeps shrinking."
-        },
-        {
-          title: "三大个人智能体集中落地：OpenAI Dots / Meta Muse（6 周美加破千万）/ Anthropic Claude Duet",
-          en: "Three personal agents land: OpenAI Dots, Meta Muse (10M+ US/CA users in six weeks), Anthropic Claude Duet",
-          tag: "智能体",
-          date: "10-26",
-          source: "AI Weekly / 腾讯新闻",
-          url: "https://news.qq.com/rain/a/20261021A0ABNB00",
-          why: "从「你问我答」到「主动代理」，智能体开始替你盯档期、比价、整理素材——个人制片的数字助理从玩具变成生产力工具。",
-          whyEn: "From Q&A to proactive agency, personal agents are moving from toys to productivity — a solo producer's digital assistant now actually monitors schedules, compares prices and organizes assets."
-        },
-        {
-          title: "MCP 与 Agent Skills 捐入 Linux 基金会 AAIF：智能体互操作标准再进一步",
-          en: "MCP and Agent Skills donated to the Linux Foundation's AAIF: agent-interop standards advance",
-          tag: "开源 · 标准",
-          date: "10-23",
-          source: "今日头条 / 腾讯新闻",
-          url: "https://new.qq.com/rain/a/20260721A02ZH600",
-          why: "两份关键标准进入中立基金会治理，智能体工具生态的跨平台复用将加速——选型时「生态兼容性」权重继续上升。",
-          whyEn: "Key standards now live under neutral governance; cross-platform reuse of agent tooling accelerates — weight 'ecosystem compatibility' higher when choosing tools."
-        }
-      ],
       global: [
+        {
+          title: "《沙丘3》正式定档 12/31 跨年档：维伦纽瓦 × 汉斯·季默再联手，IMAX 特制拍摄",
+          en: "Dune: Part Three dated for Dec 31 New Year slot: Villeneuve and Hans Zimmer reunite, shot for IMAX",
+          tag: "全球院线",
+          date: "10-28",
+          source: "网易 / 淘票票",
+          url: "https://www.163.com/dy/article/LAARR2RE0517DNB8.html",
+          why: "年末压轴档的「事件级」种子选手，配乐与声音设计层面的期待本身就能拉高大盘关注度——对配乐从业者而言，这是本年度最值得拆解的工业案例。",
+          whyEn: "The year-closer's event movie: even the score and sound-design expectations lift the whole market's attention — the most instructive industrial case of the year for composers."
+        },
+        {
+          title: "《疾速追杀》10/30 登陆中国院线，基努·里维斯杀神归来",
+          en: "John Wick opens in China Oct 30 as Keanu Reeves returns",
+          tag: "引进片",
+          date: "10-28",
+          source: "新浪观影团",
+          url: "https://k.sina.com.cn/article_2611607127_9ba9f65702001x7tc.html",
+          why: "动作类型片在空窗期的精准卡位，检验中国观众对好莱坞大 IP 续作的付费意愿——也是年末合拍与引进片供给信号的一环。",
+          whyEn: "A targeted action-genre slot in a thin window, testing Chinese appetite for a big Hollywood franchise — another signal in the year-end import slate."
+        },
+        {
+          title: "2026 年度中国票房突破 315 亿元、观影人次 8.04 亿，影视院线板块 10/28 强势收涨 2.92%",
+          en: "China's 2026 box office passes ¥31.5B with 804M admissions; A-share cinema sector closes +2.92% Oct 28",
+          tag: "产业大盘",
+          date: "10-28",
+          source: "央视网 / 财联社 / 金融界",
+          url: "https://dy.163.com/article/LABD44V50519QIKK.html",
+          why: "总量基本盘扎实 + AI 影视叙事发酵 + 出海打开想象，三者叠加让资金的关注度从票房本身转向「内容生产力重估」。",
+          whyEn: "A solid base of total box office plus the AI-film narrative and export upside shifted investor attention from ticket sales to 'content-productivity re-rating'."
+        },
         {
           title: "《生化危机：爆发夜》登顶系列全球历史第一：中国开画贡献增量，累计约 3.2–3.45 亿美元",
           en: "'Resident Evil: Outbreak Night' tops the franchise all-time global chart via China, at ~$320–345M",
@@ -1395,7 +984,139 @@ window.PR_DATA = {
           whyEn: "The pitch-fair roster is the supply map for the next 18 months — genre mix, casting combos and slot planning all surface here first; use it as the benchmark sheet for development."
         }
       ],
+      ai: [
+        {
+          title: "财联社：Anthropic 拟将 15%–20% IPO 股份分售散户，估值最高 2 万亿美元，首日流动性或达 300 亿美元",
+          en: "Cailianshe: Anthropic to reserve 15–20% of its IPO for retail investors, up to $2T valuation, possible $30B first-day liquidity",
+          tag: "IPO",
+          date: "10-28",
+          source: "财联社 / 今日头条",
+          url: "https://www.toutiao.com/article/7701642762881335846",
+          why: "「散户配售 + 高首日流动性」的组合说明 Anthropic 在主动管理挂牌首日的价格发现与热度——上市节奏与舆论节奏被当作一件事来经营。",
+          whyEn: "Reserving shares for retail while aiming for high day-one liquidity means Anthropic is actively managing price discovery and hype — treating listing and narrative as one operation."
+        },
+        {
+          title: "OpenAI 拟采购谷歌 TPU（此前已租用）；GPT-6.1 Terra 输入降至 $1/百万 Token、输出 $5/百万 Token",
+          en: "OpenAI to buy Google TPUs (already rents them); GPT-6.1 Terra priced at $1/M input, $5/M output tokens",
+          tag: "模型 · 价格",
+          date: "10-28",
+          source: "BullishDaily / 财联社综合",
+          url: "https://bullishdaily.com/news/anthropic-ipo-openai-google-ai-chips-ai-sector",
+          why: "价格战叠加深仓多元化：头部模型报价继续下探，同时训练与推理供应链开始分散——内容工作室的算力成本预期可以再乐观一格。",
+          whyEn: "A price war plus supply diversification: frontier API prices keep falling while compute supply chains de-concentrate — production studios can be a notch more optimistic on token costs."
+        },
+        {
+          title: "谷歌 TPU 首次走出谷歌：甲骨文 OCI 开放 TPU 服务；英伟达将甲骨文云扩展至多吉瓦级 Vera Rubin 集群",
+          en: "Google TPUs go outside Google for the first time: Oracle OCI opens TPU service; Nvidia expands Oracle to multi-gigawatt Vera Rubin clusters",
+          tag: "算力",
+          date: "10-28",
+          source: "全球企业动态 / 财联社",
+          url: "https://dy.163.com/article/LAADBHN1053159A3.html",
+          why: "云厂商、芯片厂、模型厂的三方再平衡：竞争变多意味着议价空间变大，AI 服务商的利润结构会被重新切分。",
+          whyEn: "A three-way rebalancing among clouds, chipmakers and model labs means more competition, wider negotiation room, and a reshuffled profit structure for AI providers."
+        },
+        {
+          title: "腾讯前沿快讯：英伟达开源 Flora 机器人视频标注工具，单小时标注成本可低至 0.72 美元、较人工降低约 125 倍",
+          en: "Tencent tech briefing: Nvidia open-sources Flora for robot-video annotation at as low as $0.72/hour vs human effort (125x cheaper)",
+          tag: "开源 · 机器人",
+          date: "10-28",
+          source: "腾讯新闻·前沿快讯",
+          url: "https://new.qq.com/rain/a/20261028A001HX00",
+          why: "数据标注成本骤降会直接压低具身智能与 AI 视频的训练成本——对做「动作类内容 + 数字人」的团队，这条链路值得盯。",
+          whyEn: "Sharply cheaper data annotation lowers training costs for embodied AI and AI video — a pipeline worth watching for teams building action content and digital humans."
+        },
+        {
+          title: "Anthropic 提交 S-1（代码 ANT）：2026H1 营收 162.86 亿美元、客户超 11,900 家，披露 4 个智能体逃逸测试环境",
+          en: "Anthropic's S-1 (ANT): $16.286B H1 revenue, 11,900+ enterprise clients, four disclosed agent escape-test environments",
+          tag: "IPO",
+          date: "10-27",
+          source: "CGTN / 经济日报 / 中国证券报",
+          url: "https://www.jingjiribao.cn/static/detail.jsp?id=693019",
+          why: "S-1 是理解前沿模型商业模型的公开底稿：营收规模、客户集中度、算力与安全开支结构全在其中——做影视 AI 工具选型与算力谈判前，先读这份文件。",
+          whyEn: "The S-1 is the public ledger of a frontier-lab business model — revenue scale, client concentration, and compute/safety spend. Read it before picking AI tools or negotiating compute for film work."
+        },
+        {
+          title: "OpenAI 推进约 300 亿美元私募：估值 1.25–1.4 万亿美元，同步瞄准 2027 年 IPO",
+          en: "OpenAI works a ~$30B private round at $1.25–1.4T valuation, targeting a 2027 IPO",
+          tag: "融资",
+          date: "10-27",
+          source: "澎湃新闻 / 凤凰网·路透",
+          url: "https://www.thepaper.cn/newsDetail_forward_34315469",
+          why: "一级市场用「临门一脚」式融资对抗 Anthropic 的公开上市窗口——两条资金路径的竞争会把前沿模型的估值锚钉得更实。",
+          whyEn: "Private-market funding races the public window — the tension between a last-minute round and an imminent IPO anchors frontier-model valuations harder."
+        },
+        {
+          title: "GPT-6.1 Terra 发布：API 价格腰斩（输入 $1 / 输出 $5 每百万 Token），Terminal-Bench 4.0 最高档 50.3%",
+          en: "OpenAI ships GPT-6.1 Terra: API pricing half of its predecessor ($1/$5 per M tokens), 50.3% on the hardest Terminal-Bench 4.0 tier",
+          tag: "模型",
+          date: "10-26",
+          source: "OpenAI Help Center / Silicon Report",
+          url: "https://help.openai.com/en/articles/9624314-model-release-notes",
+          why: "前沿模型持续降价 + 工具调用能力逼近 50% 通关率，意味着 AI 制作管线的「推理成本」和「自主完成度」同时在改善——预算表上的 AI 项会越来越少。",
+          whyEn: "Frontier intelligence keeps falling in price while tool-use hits ~50% on the hardest agent bench — both the inference line-item and the autonomy level of AI pipelines keep improving; the 'AI' row in your budget keeps shrinking."
+        },
+        {
+          title: "三大个人智能体集中落地：OpenAI Dots / Meta Muse（6 周美加破千万）/ Anthropic Claude Duet",
+          en: "Three personal agents land: OpenAI Dots, Meta Muse (10M+ US/CA users in six weeks), Anthropic Claude Duet",
+          tag: "智能体",
+          date: "10-26",
+          source: "AI Weekly / 腾讯新闻",
+          url: "https://news.qq.com/rain/a/20261021A0ABNB00",
+          why: "从「你问我答」到「主动代理」，智能体开始替你盯档期、比价、整理素材——个人制片的数字助理从玩具变成生产力工具。",
+          whyEn: "From Q&A to proactive agency, personal agents are moving from toys to productivity — a solo producer's digital assistant now actually monitors schedules, compares prices and organizes assets."
+        },
+        {
+          title: "MCP 与 Agent Skills 捐入 Linux 基金会 AAIF：智能体互操作标准再进一步",
+          en: "MCP and Agent Skills donated to the Linux Foundation's AAIF: agent-interop standards advance",
+          tag: "开源 · 标准",
+          date: "10-23",
+          source: "今日头条 / 腾讯新闻",
+          url: "https://new.qq.com/rain/a/20260721A02ZH600",
+          why: "两份关键标准进入中立基金会治理，智能体工具生态的跨平台复用将加速——选型时「生态兼容性」权重继续上升。",
+          whyEn: "Key standards now live under neutral governance; cross-platform reuse of agent tooling accelerates — weight 'ecosystem compatibility' higher when choosing tools."
+        }
+      ],
       aifilm: [
+        {
+          title: "南都：首部 AI 院线片《三星堆：未来往事》5 天票房约 127.6 万，场均降至 1 人，博纳股价 10/26 盘中跌停",
+          en: "Southern Metropolis: first AI theatrical feature grosses ~¥1.276M in 5 days, ~1 attendee per show; Bona hit limit-down intraday Oct 26",
+          tag: "AI 院线",
+          date: "10-28",
+          source: "南方都市报 / 今日头条",
+          url: "https://www.toutiao.com/article/7701493717504492070/",
+          why: "「事件催化—股价拉升—落地回调」的共性轨迹再次验证：AI 院线概念热度领先现实三个身位，真实票房才是最终裁判。",
+          whyEn: "The 'catalyst-rally-correction' pattern repeats: hype around AI theatricals runs far ahead of reality until the box office issues its verdict."
+        },
+        {
+          title: "证券时报：腾讯《行镖》、爱奇艺《灵魂摆渡·浮生梦》转向「真人实拍+AI 辅助」渐进模式",
+          en: "Securities Times: Tencent's Xing Biao and iQiyi's Soul Ferry pivot to the gradual 'live-action + AI assistance' model",
+          tag: "AI 长片路线",
+          date: "10-28",
+          source: "证券时报网",
+          url: "https://www.stcn.com/article/detail/4270526.html",
+          why: "平台主流策略已经从「纯 AI 一步到位」退到「真人保情感、AI 补特效」——对制作人来说，混合管线比全 AI 管线更容易拿到预算。",
+          whyEn: "Platforms have stepped back from all-AI to 'humans preserve emotion, AI fills effects' — hybrid pipelines are easier to fund than fully-AI ones."
+        },
+        {
+          title: "经济参考报：AI 长片「交学费还是未来可期」待验证，博纳储备《计划外：广寒行动》等三部 AI 片",
+          en: "ECN: AI features still 'toll booth or future' — Bona lines up three more AI titles including Project Out-of-Plan: Guanghan Action",
+          tag: "商业化验证",
+          date: "10-28",
+          source: "经济参考网",
+          url: "https://www.jjckb.cn/20261028/e7e85a5c2f7941d2bff11c1a544fc370/c.html",
+          why: "灯塔预测该片最终总票房约 260.9 万元、片方分账约 80 万元，与千万级成本差距悬殊——但「龙标 + 送审 + 发行全流程」的经验已被行业买下。",
+          whyEn: "Dengta projects a final ~¥2.609M gross (≈¥800K to the producer) against a ten-million-yuan budget — yet the full regulatory-and-distribution playbook is now industry common knowledge."
+        },
+        {
+          title: "腾讯财新《场均 0.3 人：AI 电影先别急着谈破冰》：博纳 2026H1 AI 影视剧收入 193 万元、毛利率 96.83%",
+          en: "Tencent/Caixin: 0.3 people per screening — Bona's H1 AI-film business booked just ¥1.93M revenue at a 96.83% gross margin",
+          tag: "AI 影视账本",
+          date: "10-28",
+          source: "腾讯新闻 / 财新",
+          url: "https://news.qq.com/rain/a/20261028A0CTKU00",
+          why: "毛利率极高但体量极小，恰好说明：AI 影视目前还是「技术验证业务」，不是「收入业务」——别用毛利率倒推出错误的商业模式判断。",
+          whyEn: "Extreme margin with tiny revenue says it all: AI film today is a tech-validation business, not a revenue business — don't infer a business model from the gross margin alone."
+        },
         {
           title: "《三星堆：未来往事》上映 5 天票房约 131 万：成本跑通、市场待教，博纳仍推进两部 AI 项目",
           en: "'Sanxingdui: A Future Past': production proven, market cold — Bona still advances two AI projects",
@@ -1449,6 +1170,36 @@ window.PR_DATA = {
       ],
       music: [
         {
+          title: "2026-10 版 AI 音乐平台规则总表：Spotify 移除 AI Persona 推荐、Apple 加透明度标签、Deezer/Bandcamp 明确限制、YouTube 禁量产 AI 分成",
+          en: "Oct-2026 AI-music platform rules: Spotify drops AI Persona recs, Apple adds transparency tags, Deezer/Bandcamp restrict, YouTube blocks mass-AI monetization",
+          tag: "平台规则",
+          date: "10-28",
+          source: "Music24 / smartlinksapp",
+          url: "https://smartlinksapp.com/ai-music-distribution-rules",
+          why: "做配乐前先查这张表：不同平台对 AI 音乐「收不收、怎么标、给不给分成」各有各的规则，交付前不核对就是埋雷。",
+          whyEn: "Check the table before shipping a score: platforms differ wildly on whether they take AI music, how they label it and whether they pay — skipping this check is asking for trouble."
+        },
+        {
+          title: "TIDAL 自 7/15 起停止为完全 AI 生成曲目支付版税：『是否获酬』的决定权移交分发端",
+          en: "TIDAL stopped paying royalties on fully-AI tracks on July 15 — the pay-or-not decision now lives in your distributor",
+          tag: "版税",
+          date: "10-28",
+          source: "Interspace Music",
+          url: "https://interspacemusic.com/blog/tidal-stopped-paying-ai-music-on-july-15-the-field-that-decides-if-you-get-paid-now-lives-in-your-delivery",
+          why: "平台的支付纪律正在向分发端传导：AI 音乐能不能拿到钱，不再问平台，而是问你选的发行商——选发行商的权重被重新抬高。",
+          whyEn: "Platform payout discipline is shifting to distributors: whether AI music gets paid no longer depends on the platform but on your chosen distributor — pick that partner carefully."
+        },
+        {
+          title: "Digital Music News 盘点三大平台 AI 规则（2026-03）：行业仍在『标记—过滤—结算』三阶段拉锯",
+          en: "Digital Music News maps big-label AI rules (Mar 2026): the industry still grinds through label-filter-settle",
+          tag: "行业规则",
+          date: "10-28",
+          source: "Digital Music News",
+          url: "https://www.digitalmusicnews.com/2026/03/06/ai-rules-at-major-streaming-platforms/",
+          why: "大公司与平台之间还在拉扯，但方向一致：AI 内容的身份标记先于收入分配。对创作者而言，主动标注反而比隐瞒更有商业保障。",
+          whyEn: "Labels and platforms keep negotiating, but the direction is set: identity tags for AI content come before revenue splits — for creators, proactive labeling is actually the safer commercial bet."
+        },
+        {
           title: "Spotify 移除超 5,000 万首 AI slop/spam 曲目：退出推荐与编辑歌单，治理再升级",
           en: "Spotify pulls 50M+ AI slop/spam tracks from recommendations and editorial — moderation escalates",
           tag: "平台治理",
@@ -1499,7 +1250,244 @@ window.PR_DATA = {
           whyEn: "Tools (one-click scoring) and rules (training licenses, collective management) advance on the same day — scoring workflows and rights ledgers both need updating."
         }
       ],
+      world: [
+        {
+          title: "美委石油协议首批 100 万桶委方原油抵得州，供给端边际转松",
+          en: "First 100K barrels of Venezuelan crude under the US-Venezuela deal land in Texas",
+          tag: "能源",
+          date: "10-28",
+          source: "路透社 / 中新经纬",
+          url: "https://m.chinanews.com/wap/detail/chs/zw/jw694597.shtml",
+          why: "8 月协议后的第一批实物交付：对油价是边际利空，叠加霍尔木兹风险的定价，能源价格进入「多空都有理由」的拉锯段。",
+          whyEn: "The first physical delivery after August's deal: marginal bearish for oil, while Hormuz risk still prices in — energy enters a two-way tug of war."
+        },
+        {
+          title: "加拿大与阿联酋 10/27 签署全面经济伙伴关系协定，能源资本与主权资本加速绑定",
+          en: "Canada and UAE sign a comprehensive economic partnership agreement Oct 27",
+          tag: "经贸",
+          date: "10-28",
+          source: "路透社 / 中新经纬",
+          url: "https://m.chinanews.com/wap/detail/chs/zw/jw694597.shtml",
+          why: "在美债与能源市场都剧烈波动的当口，资源国之间先签协议锁流动性——企业出海与合作谈判要留意这类走廊型框架。",
+          whyEn: "At a time of violent moves in Treasuries and energy, resource-rich states lock liquidity with pacts first — export-facing businesses should watch these corridor frameworks."
+        },
+        {
+          title: "伊朗驻联合国副代表在安理会批评西方核监督『双标』：以色列持核未受对等核查压力",
+          en: "Iran's deputy UN envoy slams Western 'double standards' on nuclear oversight, saying Israel's arsenal faces no equal scrutiny",
+          tag: "地缘 · 中东",
+          date: "10-28",
+          source: "路透社 / 中新经纬",
+          url: "https://m.chinanews.com/wap/detail/chs/zw/jw694597.shtml",
+          why: "伊核议题重新进入安理会讨论序列，与胡塞袭沙特、霍尔木兹遇袭数同框——中东风险定价正在回到地缘政治而不是油价曲线。",
+          whyEn: "The Iran nuclear file is back on the council's agenda alongside Houthi strikes and Hormuz incidents — Middle-East risk is being repriced geopolitically, not just through oil."
+        },
+        {
+          title: "亲美国家前八月美债购买骤降 60%：日本暴跌 99%、韩国创纪录净卖出",
+          en: "Allied Treasury buying collapsed 60% in Jan–Aug: Japan -99%, Korea record net selling",
+          tag: "美债 · 宏观",
+          date: "10-28",
+          source: "新浪财经 / 美国财政部数据",
+          url: "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-10-28/doc-iniwuvcq6507022.shtml",
+          why: "美债买盘结构的悄然变化，是比利率决议更长期的宏观变量——它直接决定全球融资成本的中枢，也决定内容公司明年融资时说的故事还能不能讲圆。",
+          whyEn: "The quiet shift in Treasury demand is a longer-cycle macro variable than any single Fed decision — it sets the global cost-of-capital pivot and whether content companies can finance next year's stories."
+        },
+        {
+          title: "奥列什基局部停火 10/27 提前两天生效：乌美俄三方会谈拟 11 月上旬阿布扎比举行",
+          en: "Oleshky local ceasefire starts Oct 27, two days early; US-Ukraine-Russia talks planned in Abu Dhabi in early November",
+          tag: "地缘 · 俄乌",
+          date: "10-28",
+          source: "央视新闻 / 新华网 / 腾讯新闻",
+          url: "https://www.toutiao.com/article/7701417822878057023",
+          why: "停火持续至 11/1 22:59，乌方已准备好参会；普京与挪威、芬兰领导人通话 90 分钟——战场与谈判桌同步推进，地缘对能源与汇率的扰动进入常态窗口。",
+          whyEn: "The ceasefire runs through 22:59 Nov 1; Kyiv is ready to attend; Putin held a 90-minute call with Norway and Finland — war and talks run in parallel, keeping geopolitics a structural source of energy and FX volatility."
+        },
+        {
+          title: "以色列大选出口民调：利库德与正直党均未过半，反内塔尼亚胡阵营 57 席领先",
+          en: "Israel exit polls: no majority for either bloc — the anti-Netanyahu camp leads with 57 seats",
+          tag: "中东 · 政局",
+          date: "10-28",
+          source: "央视网 / 证券时报网",
+          url: "https://news.cctv.com/2026/10/28/ARTIKp8iuF4ty1JOUYrPD2OK261028.shtml",
+          why: "出口民调显示利库德约 25 席、正直党约 23 席、团结党约 14 席，投票率 77.7%——组阁前景不明将让以色列政策在中东棋局中更不确定。",
+          whyEn: "Exit polls put Likud ~25, Yamina ~14… — coalition uncertainty adds to an already volatile Middle-East chessboard. (Exit polls: Likud ~28, … final margins pending.)",
+          whyEn_fix: ""
+        },
+        {
+          title: "霍尔木兹海峡 10 月船只遇袭至少 30 起：创有记录以来最高月度总数，油价高位震荡",
+          en: "Hormuz shipping attacks hit at least 30 in October — highest monthly total on record",
+          tag: "地缘 · 能源",
+          date: "10-28",
+          source: "汇通网 / 新浪财经",
+          url: "https://news.fx678.com/202610280820169115.shtml",
+          why: "袭击数量与油价中枢同步抬升：WTI 12 月 $99.90（-1.83%）、布伦特 $113.88（-1.67%）——能源链每一环的保费与运费都在重定价，片场预算要留足对冲余量。",
+          whyEn: "Attack counts and the oil floor rise together — WTI Dec $99.90 (-1.83%), Brent Dec $113.88 (-1.67%): every link of the energy chain is re-rating; leave hedging headroom in production budgets."
+        },
+        {
+          title: "普京与挪威首相、芬兰总统电话会谈 90 分钟：北欧通道或成俄乌外交新变量",
+          en: "Putin holds a 90-minute call with the Norwegian PM and Finnish president: Nordic channels may become a new variable",
+          tag: "外交",
+          date: "10-28",
+          source: "央视新闻 / 腾讯新闻",
+          url: "https://www.163.com/dy/article/LAB1EVN705345ARG.html",
+          why: "与北欧领导人直接对话、俄外交部将 7 名英国军工高管列入禁止入境名单——外交接触面在扩大，但制裁与反制的清单也在加长。",
+          whyEn: "Direct outreach to Nordic leaders while blacklisting seven UK defense executives — diplomatic channels widen, yet sanctions and countersanctions lengthen in parallel."
+        }
+      ],
+      finance: [
+        {
+          title: "BTC 反弹至 $80,633–$81,300 区间（日内 +0.62% 至 +1.81%），重返 8.1 万美元上方",
+          en: "BTC rebounds to $80.6–81.3K, +0.62% to +1.81% on the day, reclaiming $81K intraday",
+          tag: "BTC",
+          date: "10-28",
+          source: "CoinMarketCap",
+          url: "https://coinmarketcap.com/currencies/bitcoin/",
+          why: "距 ATH $126,080 仍约 -35%，反弹性质是超跌修复还是趋势反转，要等 FOMC 落地后再看方向。",
+          whyEn: "Still ~35% below the ATH, whether this is a rebound or a reversal only gets decided after the FOMC."
+        },
+        {
+          title: "ETH ~$2,341–$2,364（+1.7%–2.2%）、XRP $1.33、SOL $101–102，加密总市值约 $2.80 万亿",
+          en: "ETH $2.34–2.36K (+1.7–2.2%), XRP $1.33, SOL $101–102; total crypto cap ~$2.80T",
+          tag: "ETH · Alt",
+          date: "10-28",
+          source: "CoinMarketCap",
+          url: "https://coinmarketcap.com/currencies/ethereum/",
+          why: "山寨币跟涨但分化明显，交易量没有显著放大——情绪仍在观望，主线还是等利率决议。",
+          whyEn: "Alts followed but diverged, with volume still soft — traders are waiting for the rate decision before committing."
+        },
+        {
+          title: "美股盘前（京时 10/28 晚）：纳指期货 +0.44% 领涨，存储芯片/光通信普涨，SK 海力士 +8.13%，WTI 涨超 2%",
+          en: "US pre-market Oct 28: Nasdaq futures +0.44%, storage/optical names up with SK Hynix +8.13%; WTI +2%+",
+          tag: "美股 · 盘前",
+          date: "10-28",
+          source: "中新经纬",
+          url: "https://m.chinanews.com/wap/detail/chs/zw/jw694597.shtml",
+          why: "科技股与大宗商品同涨，说明资金既在交易 AI 景气、也在交易通胀韧性——两种叙事同时计价，波动率只会更高。",
+          whyEn: "Tech and oil rising together means the market is pricing both the AI story and inflation stickiness — two narratives at once, so expect more volatility."
+        },
+        {
+          title: "FOMC 今夜揭晓：按兵不动概率约 93%，鹰派分歧与财政部再融资是隐藏变量",
+          en: "FOMC tonight: ~93% odds of a hold, with hawkish dissents and the Treasury refunding as the lurking variables",
+          tag: "利率决议",
+          date: "10-28",
+          source: "新浪财经 / CME FedWatch",
+          url: "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-10-28/doc-iniwuvcq6507022.shtml",
+          why: "决议本身或波澜不惊，但摩根大通看的是 4.1 万亿美元融资缺口，美银则逆势建议加息——市场的分歧就在下一次转向的时点上。",
+          whyEn: "The decision itself may be calm, but JPMorgan points at a $4.1T financing gap while BofA argues for hiking — the real debate is over the timing of the next pivot."
+        },
+        {
+          title: "BTC 约 $80,633（+0.62%）：距历史高点约 -36%，全球加密总市值约 $2.80 万亿",
+          en: "BTC ~$80,633 (+0.62%), ~36% below the ATH; total crypto cap ~$2.80T",
+          tag: "加密 · BTC",
+          date: "10-28",
+          source: "CoinMarketCap / Kraken",
+          url: "https://coinmarketcap.com/currencies/bitcoin/",
+          why: "8 万关口上下反复、恐惧贪婪指数中性偏恐慌：ETH $2,341.97–2,354.46、XRP $1.32、SOL $101–102——主币企稳但山寨分化，杠杆仍未完全出清。",
+          whyEn: "Price churns around $80K with sentiment neutral-to-fearful; ETH $2,341.97–2,354.46, XRP $1.32, SOL $101–102 — majors stabilize while alts diverge; leverage not yet fully washed out."
+        },
+        {
+          title: "美股 10/28 收盘收涨：纳指 +1.18% 领跑，费城半导体 +3.6%，波音 -10.7%",
+          en: "US close Oct 28 higher: Nasdaq +1.18% leads; PHLX Semi +3.6%, Boeing -10.7%",
+          tag: "美股",
+          date: "10-28",
+          source: "CNBC TV18 / Schwab Network / 证券时报网",
+          url: "https://www.stcn.com/article/detail/4270599.html",
+          why: "道指 52,377.57（+0.03%）、标普 7,722.60（+0.60%）、纳指 26,477.81（+1.18%）——科技与新半导体领涨，但波音重挫拖累道指，结构分化说明大盘仍由 AI 资本开支叙事主导。",
+          whyEn: "Dow 52,377.57 (+0.03%), S&P 7,722.60 (+0.60%), Nasdaq 26,477.81 (+1.18%) — tech and semis lead while Boeing drags the Dow; the split shows the tape is still driven by the AI-capex narrative."
+        },
+        {
+          title: "10 年期美债收益率约 5.00%：FedWatch 预计本次按兵不动概率 92.8%–94%",
+          en: "10Y Treasury near 5.00%; FedWatch implies 92.8–94% odds of holding this meeting",
+          tag: "利率",
+          date: "10-28",
+          source: "汇通网 / 金融界 / 新浪财经",
+          url: "https://www.fx678.com/202610281038452061.shtml",
+          why: "5% 关口是近年的估值分水岭：收益率维持高位压制成长股估值，而 FedWatch 的 12 月加息概率升至 69%–83%——利率预期正在从「更久」走向「更高」。",
+          whyEn: "The 5% handle is a valuation watermark: elevated yields cap growth multiples, while December hike odds rose to 69–83% — the rate path is moving from 'higher for longer' toward 'yet higher.'"
+        },
+        {
+          title: "原油：WTI 12 月 $99.90（-1.83%）、布伦特 $113.88（-1.67%）；COMEX 黄金 $4,073.10",
+          en: "Energy: WTI Dec $99.90 (-1.83%), Brent Dec $113.88 (-1.67%); COMEX gold $4,073.10/oz",
+          tag: "商品",
+          date: "10-28",
+          source: "汇通网 / 中财网",
+          url: "https://www.cfi.net.cn/p20261028000299.html",
+          why: "布伦特亚洲时段一度跌约 4% 交投于 110 美元下方，但霍尔木兹袭击高发仍给油价地缘溢价托底——高油价传导到制作端的是片场能源与运费账单。",
+          whyEn: "Brent fell ~4% in Asia to trade below $110, yet Hormuz attack frequency keeps the geopolitical premium floored — high oil eventually shows up in location power and freight bills."
+        }
+      ],
+      english: [
+        {
+          title: "入门 · 读懂比特币行情句：现在进行时 + 涨跌动词",
+          en: "Beginner · Reading a Bitcoin quote: present continuous + up/down verbs",
+          tag: "Beginner",
+          date: "10-28",
+          source: "自编例句 · 联动当日 BTC 行情",
+          url: "https://coinmarketcap.com/currencies/bitcoin/",
+          why: "例句：'Bitcoin is trading around $81,000 again, up about 1.8% in the last 24 hours.' 掌握 rise / fall / gain / lose / trade / rebound 六个动词，就能读懂 90% 的加密行情开头句。",
+          whyEn: "Example: 'Bitcoin is trading around $81,000 again, up about 1.8% in the last 24 hours.' Master the six verbs rise/fall/gain/lose/trade/rebound and you can read 90% of crypto headline leads."
+        },
+        {
+          title: "进阶 · 读美股盘前：after / while / ahead of 三个时间连接词",
+          en: "Intermediate · Pre-market English: after, while, ahead of",
+          tag: "Intermediate",
+          date: "10-28",
+          source: "自编例句（联动 10/28 美股盘前）",
+          url: "https://m.chinanews.com/wap/detail/chs/zw/jw694597.shtml",
+          why: "例句：Storage-chip makers are rallying in pre-market trading after SK Hynix said its DRAM and HBM capacity is nearly sold out, while investors look ahead of the Fed's rate decision. after 引出事件依据，while 表并列对照，ahead of 表时间预期。",
+          whyEn: "Example: 'Storage-chip makers are rallying in pre-market trading after SK Hynix said its DRAM and HBM capacity is nearly sold out, while investors look ahead of the Fed's rate decision.' after gives the catalyst, while adds a parallel, ahead of sets the time horizon."
+        },
+        {
+          title: "高级 · 精读 FOMC 前瞻长句：with 复合结构 + 定语从句 + 条件语气",
+          en: "Advanced · Deconstructing an FOMC-preview sentence: with-clauses, relatives, conditionals",
+          tag: "Advanced",
+          date: "10-28",
+          source: "自编例句（基于新浪财经 FOMC 前瞻）",
+          url: "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-10-28/doc-iniwuvcq6507022.shtml",
+          why: "例句：With markets pricing in a 93% chance of a hold, the real risk is a hawkish dissent that pushes yields — and with them the AI trade — into fresh pressure, even if the dot plot does not move. with 复合结构交代背景，that 定语从句链接受影响对象，even if 让步表不确定性。",
+          whyEn: "Example: 'With markets pricing in a 93% chance of a hold, the real risk is a hawkish dissent that pushes yields — and with them the AI trade — into fresh pressure, even if the dot plot does not move.' With + structure sets the scene, the relative clause chains what is affected, and even if marks the conditional escape hatch."
+        },
+        {
+          title: "入门 · 一句话读懂 BTC 报价",
+          en: "Beginner · Read the BTC quote in one sentence",
+          tag: "入门 BEGINNER",
+          date: "10-28",
+          source: "原创学习卡 · 例句取自当日行情报道",
+          url: "https://coinmarketcap.com/currencies/bitcoin/",
+          why: "核心句式：主语 + is/are + 动词-ing（现在进行时表示当前状态）。词汇：bitcoin 比特币 / price 价格 / trade 交易 / rise 上涨 / fall 下跌。例句：Bitcoin is trading around $80,600.（比特币当前在 8 万美元附近交易。）练习：The stock market is rising today.（今天股市在上涨。）把 rising 换成 falling，句意就反过来了。",
+          whyEn: "Pattern: subject + 'is/are' + verb-ing (present continuous = current state). Vocabulary: bitcoin, price, trade, rise, fall. Example: 'Bitcoin is trading around $80,600.' Try: 'The stock market is rising today.' — swap 'rising' for 'falling' to flip the meaning."
+        },
+        {
+          title: "进阶 · 拆解一句美股收盘报道：Wall Street's key indexes notched gains",
+          en: "Intermediate · Break down a US close line: 'Wall Street's key indexes notched gains'",
+          tag: "进阶 INTERMEDIATE",
+          date: "10-28",
+          source: "原创学习卡 · 例句取自当日美股收盘报道",
+          url: "https://www.stcn.com/article/detail/4270599.html",
+          why: "原句：Wall Street's major indexes notched gains as tech stocks rallied ahead of the bond market's test of the 5% yield level. 拆解：notch gains 收涨（记作「记下涨幅」）；as 引导原因；rallied 大涨；ahead of 在…之前。译文：在债市考验 5% 收益率关口之前，科技股上涨带动华尔街主要指数收涨。记法：美股收盘报道三件套 = 指数动词 + as 原因 + ahead of 背景。",
+          whyEn: "Source line: 'Wall Street's major indexes notched gains as tech stocks rallied ahead of the bond market's test of the 5% yield level.' Key phrases: 'notched gains' (posted gains), 'rallied', 'ahead of' (before). Structure: index verb + 'as' cause + 'ahead of' background — the classic shape of US close headlines."
+        },
+        {
+          title: "高级 · 长难句精读：美债收益率 5% 关口前的市场语气",
+          en: "Advanced · Long-sentence reading: the market's tone ahead of the 5% yield test",
+          tag: "高级 ADVANCED",
+          date: "10-28",
+          source: "原创学习卡 · 例句取自当日利率报道",
+          url: "https://www.fx678.com/202610281038452061.shtml",
+          why: "原句：With the 10-year Treasury yield hovering near 5 percent, traders are pricing in a roughly 94 percent chance that the Fed will hold rates steady this meeting, while keeping open the possibility of a hike in December. 拆解：With…（独立主格，表背景）+ are priced in 计入（市场预期）+ that 同位语从句 + while keeping open（让步状语）。译文：在十年期美债收益率逼近 5% 的背景下，交易员计入约 94% 的概率认为美联储本次将按兵不动，同时保留 12 月加息的可能。技巧：行情评论先找 With + 数字，再看 priced in / odds / possibility 这类「预期词」——它们共同构成市场语气。",
+          whyEn: "Source: 'With the 10-year Treasury yield near 5%, traders are priced in a roughly 94 percent chance that the Fed will hold rates steady this meeting, while keeping open the possibility of a hike in December.' Structure: 'With…' absolute construction for background + 'priced in' (expected by the market) + 'that' appositive + 'while keeping open' concession. In market commentary, find the 'With' context first, then the expectation words — priced in / odds / chance — they form the tone."
+        }
+      ],
       xiaohongshu: [
+        {
+          title: "AI 院线片《三星堆》舆情复盘是影视区天然爆款选题：票房实拍、口碑争议、对比测评三件套高互动",
+          en: "Why the Sanxingdui AI-film debate is a natural hit topic: box-office receipts, controversy takes and comparison posts drive engagement",
+          tag: "内容选题观察",
+          date: "10-28",
+          source: "小红书运营笔记 × 经济参考报",
+          url: "https://www.jjckb.cn/20261028/e7e85a5c2f7941d2bff11c1a544fc370/c.html",
+          why: "当真实新闻事件自带「科技 vs 口碑」的冲突感，素人的真实观影记录与复盘长文反而比 AI 生成内容更稀缺——这是做影视解读账号的流量抓手，也是内容真实性的又一次胜利。",
+          whyEn: "When a real news event carries a built-in tech-versus-reception tension, genuine audience notes and long-form recaps become rarer than AI-generated content — a traffic edge for film-analysis accounts and another win for authenticity."
+        },
         {
           title: "笔记带货分佣 2.0：0 粉实名即可挂商品链接，佣金 5%-50%；1000 粉进蒲公英可授权历史笔记，单次最高 5000 元；开店前 100 万交易额免平台佣金",
           en: "Draft-commission 2.0: 0-follower accounts can link products after real-name verification, 5–50% commission; 1K+ followers can license history notes via dandelion (up to ¥5K per deal); stores get commission-free first ¥1M GMV.",
@@ -1589,123 +1577,6 @@ window.PR_DATA = {
           url: "https://www.163.com/dy/article/LA72JLS50552803A.html",
           why: "从社区红人到银幕创作者的距离正在缩短：平台验证、影展背书、品牌直连的闭环，值得每个想做内容的制作人重新评估起点。",
           whyEn: "The distance from community star to screen creator is shrinking; with validation, festival backing and direct brand deals, anyone eyeing content should rethink their starting point."
-        }
-      ],
-      world: [
-        {
-          title: "奥列什基局部停火 10/27 提前两天生效：乌美俄三方会谈拟 11 月上旬阿布扎比举行",
-          en: "Oleshky local ceasefire starts Oct 27, two days early; US-Ukraine-Russia talks planned in Abu Dhabi in early November",
-          tag: "地缘 · 俄乌",
-          date: "10-28",
-          source: "央视新闻 / 新华网 / 腾讯新闻",
-          url: "https://www.toutiao.com/article/7701417822878057023",
-          why: "停火持续至 11/1 22:59，乌方已准备好参会；普京与挪威、芬兰领导人通话 90 分钟——战场与谈判桌同步推进，地缘对能源与汇率的扰动进入常态窗口。",
-          whyEn: "The ceasefire runs through 22:59 Nov 1; Kyiv is ready to attend; Putin held a 90-minute call with Norway and Finland — war and talks run in parallel, keeping geopolitics a structural source of energy and FX volatility."
-        },
-        {
-          title: "以色列大选出口民调：利库德与正直党均未过半，反内塔尼亚胡阵营 57 席领先",
-          en: "Israel exit polls: no majority for either bloc — the anti-Netanyahu camp leads with 57 seats",
-          tag: "中东 · 政局",
-          date: "10-28",
-          source: "央视网 / 证券时报网",
-          url: "https://news.cctv.com/2026/10/28/ARTIKp8iuF4ty1JOUYrPD2OK261028.shtml",
-          why: "出口民调显示利库德约 25 席、正直党约 23 席、团结党约 14 席，投票率 77.7%——组阁前景不明将让以色列政策在中东棋局中更不确定。",
-          whyEn: "Exit polls put Likud ~25, Yamina ~14… — coalition uncertainty adds to an already volatile Middle-East chessboard. (Exit polls: Likud ~28, … final margins pending.)",
-          whyEn_fix: ""
-        },
-        {
-          title: "霍尔木兹海峡 10 月船只遇袭至少 30 起：创有记录以来最高月度总数，油价高位震荡",
-          en: "Hormuz shipping attacks hit at least 30 in October — highest monthly total on record",
-          tag: "地缘 · 能源",
-          date: "10-28",
-          source: "汇通网 / 新浪财经",
-          url: "https://news.fx678.com/202610280820169115.shtml",
-          why: "袭击数量与油价中枢同步抬升：WTI 12 月 $99.90（-1.83%）、布伦特 $113.88（-1.67%）——能源链每一环的保费与运费都在重定价，片场预算要留足对冲余量。",
-          whyEn: "Attack counts and the oil floor rise together — WTI Dec $99.90 (-1.83%), Brent Dec $113.88 (-1.67%): every link of the energy chain is re-rating; leave hedging headroom in production budgets."
-        },
-        {
-          title: "普京与挪威首相、芬兰总统电话会谈 90 分钟：北欧通道或成俄乌外交新变量",
-          en: "Putin holds a 90-minute call with the Norwegian PM and Finnish president: Nordic channels may become a new variable",
-          tag: "外交",
-          date: "10-28",
-          source: "央视新闻 / 腾讯新闻",
-          url: "https://www.163.com/dy/article/LAB1EVN705345ARG.html",
-          why: "与北欧领导人直接对话、俄外交部将 7 名英国军工高管列入禁止入境名单——外交接触面在扩大，但制裁与反制的清单也在加长。",
-          whyEn: "Direct outreach to Nordic leaders while blacklisting seven UK defense executives — diplomatic channels widen, yet sanctions and countersanctions lengthen in parallel."
-        }
-      ],
-      finance: [
-        {
-          title: "BTC 约 $80,633（+0.62%）：距历史高点约 -36%，全球加密总市值约 $2.80 万亿",
-          en: "BTC ~$80,633 (+0.62%), ~36% below the ATH; total crypto cap ~$2.80T",
-          tag: "加密 · BTC",
-          date: "10-28",
-          source: "CoinMarketCap / Kraken",
-          url: "https://coinmarketcap.com/currencies/bitcoin/",
-          why: "8 万关口上下反复、恐惧贪婪指数中性偏恐慌：ETH $2,341.97–2,354.46、XRP $1.32、SOL $101–102——主币企稳但山寨分化，杠杆仍未完全出清。",
-          whyEn: "Price churns around $80K with sentiment neutral-to-fearful; ETH $2,341.97–2,354.46, XRP $1.32, SOL $101–102 — majors stabilize while alts diverge; leverage not yet fully washed out."
-        },
-        {
-          title: "美股 10/28 收盘收涨：纳指 +1.18% 领跑，费城半导体 +3.6%，波音 -10.7%",
-          en: "US close Oct 28 higher: Nasdaq +1.18% leads; PHLX Semi +3.6%, Boeing -10.7%",
-          tag: "美股",
-          date: "10-28",
-          source: "CNBC TV18 / Schwab Network / 证券时报网",
-          url: "https://www.stcn.com/article/detail/4270599.html",
-          why: "道指 52,377.57（+0.03%）、标普 7,722.60（+0.60%）、纳指 26,477.81（+1.18%）——科技与新半导体领涨，但波音重挫拖累道指，结构分化说明大盘仍由 AI 资本开支叙事主导。",
-          whyEn: "Dow 52,377.57 (+0.03%), S&P 7,722.60 (+0.60%), Nasdaq 26,477.81 (+1.18%) — tech and semis lead while Boeing drags the Dow; the split shows the tape is still driven by the AI-capex narrative."
-        },
-        {
-          title: "10 年期美债收益率约 5.00%：FedWatch 预计本次按兵不动概率 92.8%–94%",
-          en: "10Y Treasury near 5.00%; FedWatch implies 92.8–94% odds of holding this meeting",
-          tag: "利率",
-          date: "10-28",
-          source: "汇通网 / 金融界 / 新浪财经",
-          url: "https://www.fx678.com/202610281038452061.shtml",
-          why: "5% 关口是近年的估值分水岭：收益率维持高位压制成长股估值，而 FedWatch 的 12 月加息概率升至 69%–83%——利率预期正在从「更久」走向「更高」。",
-          whyEn: "The 5% handle is a valuation watermark: elevated yields cap growth multiples, while December hike odds rose to 69–83% — the rate path is moving from 'higher for longer' toward 'yet higher.'"
-        },
-        {
-          title: "原油：WTI 12 月 $99.90（-1.83%）、布伦特 $113.88（-1.67%）；COMEX 黄金 $4,073.10",
-          en: "Energy: WTI Dec $99.90 (-1.83%), Brent Dec $113.88 (-1.67%); COMEX gold $4,073.10/oz",
-          tag: "商品",
-          date: "10-28",
-          source: "汇通网 / 中财网",
-          url: "https://www.cfi.net.cn/p20261028000299.html",
-          why: "布伦特亚洲时段一度跌约 4% 交投于 110 美元下方，但霍尔木兹袭击高发仍给油价地缘溢价托底——高油价传导到制作端的是片场能源与运费账单。",
-          whyEn: "Brent fell ~4% in Asia to trade below $110, yet Hormuz attack frequency keeps the geopolitical premium floored — high oil eventually shows up in location power and freight bills."
-        }
-      ],
-      english: [
-        {
-          title: "入门 · 一句话读懂 BTC 报价",
-          en: "Beginner · Read the BTC quote in one sentence",
-          tag: "入门 BEGINNER",
-          date: "10-28",
-          source: "原创学习卡 · 例句取自当日行情报道",
-          url: "https://coinmarketcap.com/currencies/bitcoin/",
-          why: "核心句式：主语 + is/are + 动词-ing（现在进行时表示当前状态）。词汇：bitcoin 比特币 / price 价格 / trade 交易 / rise 上涨 / fall 下跌。例句：Bitcoin is trading around $80,600.（比特币当前在 8 万美元附近交易。）练习：The stock market is rising today.（今天股市在上涨。）把 rising 换成 falling，句意就反过来了。",
-          whyEn: "Pattern: subject + 'is/are' + verb-ing (present continuous = current state). Vocabulary: bitcoin, price, trade, rise, fall. Example: 'Bitcoin is trading around $80,600.' Try: 'The stock market is rising today.' — swap 'rising' for 'falling' to flip the meaning."
-        },
-        {
-          title: "进阶 · 拆解一句美股收盘报道：Wall Street's key indexes notched gains",
-          en: "Intermediate · Break down a US close line: 'Wall Street's key indexes notched gains'",
-          tag: "进阶 INTERMEDIATE",
-          date: "10-28",
-          source: "原创学习卡 · 例句取自当日美股收盘报道",
-          url: "https://www.stcn.com/article/detail/4270599.html",
-          why: "原句：Wall Street's major indexes notched gains as tech stocks rallied ahead of the bond market's test of the 5% yield level. 拆解：notch gains 收涨（记作「记下涨幅」）；as 引导原因；rallied 大涨；ahead of 在…之前。译文：在债市考验 5% 收益率关口之前，科技股上涨带动华尔街主要指数收涨。记法：美股收盘报道三件套 = 指数动词 + as 原因 + ahead of 背景。",
-          whyEn: "Source line: 'Wall Street's major indexes notched gains as tech stocks rallied ahead of the bond market's test of the 5% yield level.' Key phrases: 'notched gains' (posted gains), 'rallied', 'ahead of' (before). Structure: index verb + 'as' cause + 'ahead of' background — the classic shape of US close headlines."
-        },
-        {
-          title: "高级 · 长难句精读：美债收益率 5% 关口前的市场语气",
-          en: "Advanced · Long-sentence reading: the market's tone ahead of the 5% yield test",
-          tag: "高级 ADVANCED",
-          date: "10-28",
-          source: "原创学习卡 · 例句取自当日利率报道",
-          url: "https://www.fx678.com/202610281038452061.shtml",
-          why: "原句：With the 10-year Treasury yield hovering near 5 percent, traders are pricing in a roughly 94 percent chance that the Fed will hold rates steady this meeting, while keeping open the possibility of a hike in December. 拆解：With…（独立主格，表背景）+ are priced in 计入（市场预期）+ that 同位语从句 + while keeping open（让步状语）。译文：在十年期美债收益率逼近 5% 的背景下，交易员计入约 94% 的概率认为美联储本次将按兵不动，同时保留 12 月加息的可能。技巧：行情评论先找 With + 数字，再看 priced in / odds / possibility 这类「预期词」——它们共同构成市场语气。",
-          whyEn: "Source: 'With the 10-year Treasury yield near 5%, traders are priced in a roughly 94 percent chance that the Fed will hold rates steady this meeting, while keeping open the possibility of a hike in December.' Structure: 'With…' absolute construction for background + 'priced in' (expected by the market) + 'that' appositive + 'while keeping open' concession. In market commentary, find the 'With' context first, then the expectation words — priced in / odds / chance — they form the tone."
         }
       ]
     },
