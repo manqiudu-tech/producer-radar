@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DU DAILY · 每日资讯 —— 制作人的每日产业资讯</title>
-<meta name="description" content="DU DAILY · 每日资讯：今日简报 / 全球影视 / AI 资讯 / AI 影视 / 音乐配乐 / 小红书，制作人的每日产业资讯，每日追加即可看到最新资讯。">
+<title>DU DAILY · 每日资讯 —— 制作人的融资与决策雷达</title>
+<meta name="description" content="DU DAILY · 每日资讯：今日必看 / 钱与政策 / 市场与买方 / 技术与内容。影视项目融资案例、影视基金动向、并购与版权交易单价、完片担保、各地专项补贴、税收返还、基金申报窗口期，以及平台需求与 AI 内容动向。">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -14,7 +14,7 @@
     <div class="brand">
       <h1>每日<span class="accent">资讯</span></h1>
       <p class="brand-en">DU DAILY · INDUSTRY BRIEF</p>
-      <p class="tagline">制作人 · 制片人的每日产业资讯 —— 全球影视 × AI × 音乐配乐</p>
+      <p class="tagline">制作人 · 制片人的融资与决策雷达 —— 钱与政策 × 市场与买方 × 技术与内容</p>
     </div>
     <div class="update-info">
       <span class="dot"></span>
@@ -24,102 +24,50 @@
 </header>
 
 <nav class="tabs container" id="tabs"></nav>
+<div class="container day-bar"><div class="day-switch" id="day-switch"></div></div>
 
 <main class="container">
   <section id="panel-brief" class="panel active">
     <div class="section-head">
-      <h2>今日简报 <span class="en">DAILY BRIEF</span></h2>
-      <p class="sub">每日精选跨四大板块的高含金量信息，每条附来源与「制作人视角」解读。</p>
-      <div class="day-switch" id="day-switch"></div>
+      <h2>今日必看 <span class="en">TODAY'S CALL</span></h2>
+      <p class="sub">只放当天真正影响决策的几条，每条带「投资含义」—— 看的是钱往哪走，不是新闻热度。</p>
+      <div class="trend-box" id="trend-brief"></div>
     </div>
     <div class="metrics" id="metrics"></div>
     <div class="cards" id="brief-cards"></div>
   </section>
 
-  <section id="panel-global" class="panel">
+  <section id="panel-money" class="panel">
     <div class="section-head">
-      <h2>全球影视 <span class="en">GLOBAL SCREEN</span></h2>
-      <p class="sub">电影与剧集等多元形式：全球票房 / 绿灯立项 / 开机 / 产业并购 / 流媒体剧集 / 发行策略，只做产业信号，不做娱乐八卦。</p>
+      <h2>钱与政策 <span class="en">MONEY &amp; POLICY</span></h2>
+      <p class="sub">影视项目融资案例 / 影视基金动向 / 并购 / 版权交易单价 / 完片担保机构动态 / 各地影视专项补贴 / 税收返还 / 基金申报窗口期与截止日。这一层只回答一个问题：钱从哪来、怎么拿、什么时候截止。</p>
+      <div class="trend-box" id="trend-money"></div>
     </div>
-    <div class="batch-note" id="batch-global"></div>
-    <div class="trend-box" id="trend-global"></div>
-    <div class="cards" id="global-cards"></div>
+    <div id="money-groups"></div>
   </section>
 
-  <section id="panel-ai" class="panel">
+  <section id="panel-market" class="panel">
     <div class="section-head">
-      <h2>AI 资讯 <span class="en">AI HEADLINES</span></h2>
-      <p class="sub">大模型 / 产品 / 融资 / 政策 / 智能体 —— 每日快速知晓 AI 发展，一条不落。</p>
+      <h2>市场与买方 <span class="en">MARKET &amp; BUYERS</span></h2>
+      <p class="sub">全球票房与发行 / 平台片单与采购需求 / 地缘与外部环境 / 注意力流向 —— 谁在买、买多少、按什么标准买。</p>
+      <div class="trend-box" id="trend-market"></div>
     </div>
-    <div class="batch-note" id="batch-ai"></div>
-    <div class="trend-box" id="trend-ai"></div>
-    <div class="cards" id="ai-cards"></div>
+    <div id="market-groups"></div>
   </section>
 
-  <section id="panel-aifilm" class="panel">
+  <section id="panel-tech" class="panel">
     <div class="section-head">
-      <h2>AI 影视 <span class="en">AI FILM</span></h2>
-      <p class="sub">AI 长片项目、生产管线、工具与资本动向。站在制作人视角看：哪些值得跟进，哪些只是噪音。</p>
+      <h2>技术与内容 <span class="en">TECH &amp; CONTENT</span></h2>
+      <p class="sub">AI 资讯 / AI 影视 / 音乐与配乐 —— 生产端的能力变化，以及它如何改写成本结构。</p>
+      <div class="trend-box" id="trend-tech"></div>
     </div>
-    <div class="batch-note" id="batch-aifilm"></div>
-    <div class="trend-box" id="trend-aifilm"></div>
-    <div class="cards" id="aifilm-cards"></div>
-  </section>
-
-  <section id="panel-music" class="panel">
-    <div class="section-head">
-      <h2>音乐配乐 <span class="en">MUSIC &amp; SCORE</span></h2>
-      <p class="sub">音乐选择 / 配乐行业 / 版权与授权 / AI 音乐工具 —— 我负责的工种，必须有第一手雷达。</p>
-    </div>
-    <div class="batch-note" id="batch-music"></div>
-    <div class="trend-box" id="trend-music"></div>
-    <div class="cards" id="music-cards"></div>
-  </section>
-
-  <section id="panel-xiaohongshu" class="panel">
-    <div class="section-head">
-      <h2>小红书 <span class="en">XIAOHONGSHU</span></h2>
-      <p class="sub">中文内容世界的第一手风向标——爆款趋势 / 涨粉方法论 / 变现机制 / 平台动向，为自媒体人提供全品类雷达。 <span class="en">First-hand compass for Chinese content trends — viral formats, growth playbooks, monetization mechanics and platform moves for self-media creators.</span></p>
-    </div>
-    <div class="batch-note" id="batch-xiaohongshu"></div>
-    <div class="trend-box" id="trend-xiaohongshu"></div>
-    <div class="cards" id="xiaohongshu-cards"></div>
-  </section>
-
-  <section id="panel-world" class="panel">
-    <div class="section-head">
-      <h2>国际新闻 <span class="en">WORLD NEWS</span></h2>
-      <p class="sub">俄乌、中东、能源与全球政经 —— 每条都标注来源，制作预算的地缘风向标。</p>
-    </div>
-    <div class="batch-note" id="batch-world"></div>
-    <div class="trend-box" id="trend-world"></div>
-    <div class="cards" id="world-cards"></div>
-  </section>
-
-  <section id="panel-finance" class="panel">
-    <div class="section-head">
-      <h2>股币信号 <span class="en">FINANCE &amp; CRYPTO</span></h2>
-      <p class="sub">BTC / ETH / 美股 / 利率 —— 适合炒股炒币的专业信号台，数据可溯源，观点讲逻辑。</p>
-    </div>
-    <div class="batch-note" id="batch-finance"></div>
-    <div class="trend-box" id="trend-finance"></div>
-    <div class="cards" id="finance-cards"></div>
-  </section>
-
-  <section id="panel-english" class="panel">
-    <div class="section-head">
-      <h2>英语学习 <span class="en">ENGLISH DAILY</span></h2>
-      <p class="sub">入门 → 进阶 → 高级，难度循序渐进；每天一句真实行情新闻，拆到能背、能用。</p>
-    </div>
-    <div class="batch-note" id="batch-english"></div>
-    <div class="trend-box" id="trend-english"></div>
-    <div class="cards" id="english-cards"></div>
+    <div id="tech-groups"></div>
   </section>
 
   <section id="panel-watchlist" class="panel">
     <div class="section-head">
       <h2>追踪名单 <span class="en">WATCHLIST</span></h2>
-      <p class="sub">长期盯梢的信号源：公司、项目、工具、创作者。只追加，不覆盖。</p>
+      <p class="sub">长期盯梢的钱与政策信号源：基金、补贴窗口、公司与项目。只追加，不覆盖。</p>
     </div>
     <div class="cards watch-grid" id="watchlist-cards"></div>
   </section>
@@ -142,6 +90,27 @@
   var TABS = window.PR_DATA.tabs;
   var WATCHLIST = window.PR_DATA.watchlist;
   var currentDayIndex = 0;
+
+  /* 四层结构的组内编排：每组 = 一个数据键 + 中文标题 + 英文副标 */
+  var GROUPS = {
+    money: [
+      { key: "money",   title: "影视资本 · 基金与融资", en: "CAPITAL & FUNDS" },
+      { key: "policy",  title: "补贴 · 税收 · 申报窗口", en: "POLICY & WINDOWS" },
+      { key: "finance", title: "资本市场温度",           en: "MARKET TEMP" }
+    ],
+    market: [
+      { key: "global",       title: "票房与发行",     en: "BOX OFFICE & RELEASE" },
+      { key: "platform",     title: "平台需求",       en: "PLATFORM DEMAND" },
+      { key: "world",        title: "地缘与外部环境", en: "GEOPOLITICS" },
+      { key: "xiaohongshu",  title: "注意力流向",     en: "ATTENTION" }
+    ],
+    tech: [
+      { key: "ai",      title: "AI 资讯",   en: "AI HEADLINES" },
+      { key: "aifilm",  title: "AI 影视",   en: "AI FILM" },
+      { key: "music",   title: "音乐与配乐", en: "MUSIC & SCORE" },
+      { key: "english", title: "英语补给",   en: "ENGLISH DAILY" }
+    ]
+  };
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
@@ -168,37 +137,20 @@
     wrap.appendChild(row);
   }
 
-  /* ---------- 批次说明（自动计算：本批 N 条 + 历史 M 条） ---------- */
-  function renderBatch(id, key) {
+  /* ---------- 趋势段（双语，支持多键回退） ---------- */
+  function renderTrend(id, day, keys) {
     var wrap = document.getElementById(id);
+    if (!wrap) return;
     wrap.innerHTML = "";
-    var list = (DAYS[currentDayIndex][key] || []);
-    var n = list.length;
-    var m = 0;
-    for (var i = currentDayIndex + 1; i < DAYS.length; i++) {
-      m += (DAYS[i][key] || []).length;
-    }
-    var cn = "本批 " + keyLabel(key) + " 追加 " + n + " 条 · 历史 " + m + " 条保留（合计 " + (n + m) + "）";
-    var en = "Appended " + n + " this batch · " + m + " kept from history (total " + (n + m) + ")";
-    wrap.appendChild(el("p", "batch-cn", cn));
-    wrap.appendChild(el("p", "batch-en", en));
-  }
-
-  function keyLabel(key) {
-    var map = { global: "全球影视", ai: "AI 资讯", aifilm: "AI 影视", music: "音乐配乐", xiaohongshu: "小红书", world: "国际新闻", finance: "股币信号", english: "英语学习" };
-    return map[key] || key;
-  }
-
-  /* ---------- 趋势段（双语） ---------- */
-  function renderTrend(id, day, key) {
-    var wrap = document.getElementById(id);
-    wrap.innerHTML = "";
-    var t = day.trends && day.trends[key];
+    var t = null;
+    (keys || []).forEach(function (k) {
+      if (!t && day.trends && day.trends[k]) t = day.trends[k];
+    });
     if (!t) return;
     var box = el("div", "trend-inner");
     box.appendChild(el("span", "trend-tag", "TREND · 趋势"));
     box.appendChild(el("p", "trend-cn", t.cn));
-    box.appendChild(el("p", "trend-en", t.en));
+    if (t.en) box.appendChild(el("p", "trend-en", t.en));
     wrap.appendChild(box);
   }
 
@@ -216,10 +168,12 @@
   }
 
   function switchTab(id) {
-    var btns = document.querySelectorAll(".tab");
-    btns.forEach(function (b) { b.classList.toggle("active", b.dataset.tab === id); });
-    var panels = document.querySelectorAll(".panel");
-    panels.forEach(function (p) { p.classList.toggle("active", p.id === "panel-" + id); });
+    document.querySelectorAll(".tab").forEach(function (b) {
+      b.classList.toggle("active", b.dataset.tab === id);
+    });
+    document.querySelectorAll(".panel").forEach(function (p) {
+      p.classList.toggle("active", p.id === "panel-" + id);
+    });
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -244,6 +198,20 @@
       whyEn.appendChild(document.createTextNode(item.whyEn));
       c.appendChild(whyEn);
     }
+    if (item.funding) {
+      var f = el("div", "funding");
+      var line = el("p", "funding-cn");
+      line.appendChild(el("span", "funding-label", "投资含义 · "));
+      line.appendChild(document.createTextNode(item.funding));
+      f.appendChild(line);
+      if (item.fundingEn) {
+        var fe = el("p", "funding-en");
+        fe.appendChild(el("span", "why-en-label", "Investment read · "));
+        fe.appendChild(document.createTextNode(item.fundingEn));
+        f.appendChild(fe);
+      }
+      c.appendChild(f);
+    }
     if (item.source) {
       var meta = el("p", "meta");
       meta.appendChild(el("span", "source", "来源：" + item.source));
@@ -259,35 +227,71 @@
     return c;
   }
 
+  /* ---------- 分组渲染（钱与政策 / 市场与买方 / 技术与内容） ---------- */
+  function renderGroups(containerId, day, groups) {
+    var wrap = document.getElementById(containerId);
+    if (!wrap) return;
+    wrap.innerHTML = "";
+
+    var total = 0;
+    var histTotal = 0;
+    groups.forEach(function (g) {
+      total += (day[g.key] || []).length;
+      for (var i = currentDayIndex + 1; i < DAYS.length; i++) {
+        histTotal += (DAYS[i][g.key] || []).length;
+      }
+    });
+
+    /* 整层当期为空：只给一条整层提示，不铺空壳 */
+    if (!total) {
+      var hint = el("p", "empty",
+        "本期该层暂无新条目" + (histTotal ? "（历史存档共 " + histTotal + " 条，点上方日期可查看）" : "") + "。");
+      wrap.appendChild(hint);
+      return;
+    }
+
+    groups.forEach(function (g) {
+      var list = day[g.key] || [];
+
+      var hist = 0;
+      for (var i = currentDayIndex + 1; i < DAYS.length; i++) {
+        hist += (DAYS[i][g.key] || []).length;
+      }
+      /* 当期无数据但历史有数据的分组，保留占位头，让四层结构的骨架始终可见 */
+      if (!list.length && !hist) return;
+
+      var block = el("div", "group" + (list.length ? "" : " group-empty"));
+      var head = el("div", "group-head");
+      head.appendChild(el("h3", null, g.title));
+      head.appendChild(el("span", "group-en", g.en));
+      head.appendChild(el("span", "group-count",
+        "本期 " + list.length + " 条 · 历史 " + hist + " 条"));
+      block.appendChild(head);
+
+      if (list.length) {
+        var grid = el("div", "cards");
+        list.forEach(function (item) { grid.appendChild(card(item)); });
+        block.appendChild(grid);
+      } else {
+        block.appendChild(el("p", "empty group-empty-note", "本期未更新，历史 " + hist + " 条可切换日期查看。"));
+      }
+      wrap.appendChild(block);
+    });
+  }
+
   /* ---------- 每日渲染 ---------- */
   function renderDay(day) {
-    document.getElementById("updated-date").textContent = day.date + (day.batch ? " · " + day.batch : "");
+    document.getElementById("updated-date").textContent =
+      day.date + (day.batch ? " · " + day.batch : "");
     renderMetrics(day);
-    renderBatch("batch-global", "global");
-    renderBatch("batch-ai", "ai");
-    renderBatch("batch-aifilm", "aifilm");
-    renderBatch("batch-music", "music");
-    renderBatch("batch-xiaohongshu", "xiaohongshu");
-    renderBatch("batch-world", "world");
-    renderBatch("batch-finance", "finance");
-    renderBatch("batch-english", "english");
-    renderTrend("trend-global", day, "global");
-    renderTrend("trend-ai", day, "ai");
-    renderTrend("trend-aifilm", day, "aifilm");
-    renderTrend("trend-music", day, "music");
-    renderTrend("trend-xiaohongshu", day, "xiaohongshu");
-    renderTrend("trend-world", day, "world");
-    renderTrend("trend-finance", day, "finance");
-    renderTrend("trend-english", day, "english");
+    renderTrend("trend-brief", day, ["brief", "global"]);
+    renderTrend("trend-money", day, ["money", "finance"]);
+    renderTrend("trend-market", day, ["market", "global"]);
+    renderTrend("trend-tech", day, ["tech", "aifilm", "ai"]);
     fill("brief-cards", day.brief);
-    fill("global-cards", day.global);
-    fill("ai-cards", day.ai);
-    fill("aifilm-cards", day.aifilm);
-    fill("music-cards", day.music);
-    fill("xiaohongshu-cards", day.xiaohongshu);
-    fill("world-cards", day.world);
-    fill("finance-cards", day.finance);
-    fill("english-cards", day.english);
+    renderGroups("money-groups", day, GROUPS.money);
+    renderGroups("market-groups", day, GROUPS.market);
+    renderGroups("tech-groups", day, GROUPS.tech);
     renderDaySwitch();
   }
 
@@ -317,10 +321,10 @@
   /* ---------- 追踪名单 ---------- */
   function renderWatchlist() {
     var wrap = document.getElementById("watchlist-cards");
-    WATCHLIST.forEach(function (w) {
+    (WATCHLIST || []).forEach(function (w) {
       var c = el("article", "card watch-card");
       var top = el("div", "card-top");
-      top.appendChild(el("span", "tag", w.type));
+      if (w.type) top.appendChild(el("span", "tag", w.type));
       if (w.signal) top.appendChild(el("span", "date", "盯梢：" + w.signal));
       c.appendChild(top);
       c.appendChild(el("h3", "card-title", w.name));
@@ -334,8 +338,6 @@
       wrap.appendChild(c);
     });
   }
-
-
 
   renderTabs();
   renderDay(DAYS[0]);

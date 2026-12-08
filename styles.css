@@ -369,3 +369,58 @@ main.container { padding-top: 28px; padding-bottom: 60px; }
 .card .meta {
   margin-top: 0.5rem;
 }
+
+
+/* ===== 四层结构：日期条 / 分组标题 / 投资含义 ===== */
+.day-bar { padding: 14px 20px 0; }
+.day-bar .day-switch { margin-top: 0; }
+
+.group { margin-bottom: 4px; }
+.group-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  border-left: 3px solid var(--gold);
+  padding-left: 12px;
+  margin: 26px 0 14px;
+}
+.group-head h3 {
+  font-size: 17px;
+  font-weight: 700;
+  font-family: "Songti SC", "STSong", Georgia, serif;
+  color: var(--text);
+}
+.group-en {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--muted);
+}
+.group-count {
+  margin-left: auto;
+  font-size: 11px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.funding {
+  background: rgba(212, 169, 78, 0.07);
+  border-left: 2px solid var(--gold);
+  border-radius: 6px;
+  padding: 8px 11px;
+}
+.funding-cn { font-size: 13px; line-height: 1.6; color: var(--text); }
+.funding-label { color: var(--gold-soft); font-weight: 700; }
+.funding-en {
+  margin-top: 5px;
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: rgba(232, 201, 122, 0.6);
+  font-family: "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+}
+
+@media (max-width: 720px) {
+  .group-count { display: none; }
+}
+
+.group-empty .group-head { opacity: 0.62; }
+.group-empty-note { margin: 0 0 6px 15px; font-size: 12.5px; }
