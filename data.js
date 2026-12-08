@@ -1,9 +1,10 @@
 /* ============================================================
    DU DAILY · 每日资讯 —— 数据文件
-   形态：板块化 · 双语 · 批次说明 · 数据指标 · 每日更新
+   结构：四层 —— 今日必看 brief / 钱与政策 money+policy+finance /
+         市场与买方 global+platform+world+xiaohongshu / 技术与内容 ai+aifilm+music+english
+   条目字段：title / en / tag / date / source / url / why / whyEn / funding / fundingEn
+   funding = 投资含义（钱怎么算、窗口何时关、对预算与回款的影响）
    只追加，不覆盖：每天在最前面新增一期，历史期次保留不删除
-   板块：brief 今日简报 / global 全球影视 / ai AI 资讯 / aifilm AI 影视 / music 音乐配乐
-   每条 item：title / tag / date / source / url / why
    ============================================================ */
 
 window.PR_DATA = {
